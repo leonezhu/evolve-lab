@@ -1,0 +1,18 @@
+gen1 elites: [{"quiz_len": 12, "new_ratio": 0.46, "distractor_mix": [0.348, 0.455, 0.197], "family_scope": 2, "option_count": 3, "spaced_interval": 2}, {"quiz_len": 8, "new_ratio": 0.88, "distractor_mix": [0.452, 0.232, 0.317], "family_scope": 4, "option_count": 2, "spaced_interval": 1}]
+  gen2 v0 seed=20260813 ok=True err=0.42
+  gen2 v1 seed=20260814 ok=True err=0.13
+  gen2 v2 seed=20260815 ok=True err=0.5
+  gen2 v3 seed=20260816 ok=True err=0.38
+  gen2 v4 seed=20260817 ok=True err=0.38
+  gen2 v5 seed=20260818 ok=True err=0.38
+gen2 avg: 82.5
+  gen3 v0 seed=20260913 ok=False err=None
+  gen3 v1 seed=20260914 ok=True err=0.31
+  gen3 v2 seed=20260915 ok=True err=0.28
+  gen3 v3 seed=20260916 ok=False err=None
+  gen3 v4 seed=20260917 ok=True err=0.38
+  gen3 v5 seed=20260918 ok=True err=0.19
+gen3 avg: 88.6
+
+CURVE: {"gens": [90.2, 82.5, 88.6], "best": {"score": 91.8, "genes": {"quiz_len": 16, "new_ratio": 0.88, "distractor_mix": [0.419, 0.288, 0.294], "family_scope": 2, "option_count": 3, "spaced_interval": 3}, "gen": 2, "seed": 20260816, "error_rate": 0.38}}
+BEST genes: {"quiz_len": 16, "new_ratio": 0.88, "distractor_mix": [0.419, 0.288, 0.294], "family_scope": 2, "option_count": 3, "spaced_interval": 3}

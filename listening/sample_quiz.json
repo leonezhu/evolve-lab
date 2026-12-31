@@ -1,0 +1,398 @@
+{
+ "genes_used": {
+  "quiz_len": 12,
+  "new_ratio": 0.88,
+  "distractor_mix": [
+   0.419,
+   0.288,
+   0.294
+  ],
+  "family_scope": 2,
+  "option_count": 3,
+  "spaced_interval": 3
+ },
+ "seed": 20261231,
+ "questions": [
+  {
+   "q": 1,
+   "pair_id": "P15",
+   "family": "C",
+   "prompt_word": "音",
+   "prompt_jyutping": "jam1",
+   "options": [
+    {
+     "word": "因",
+     "jyutping": "jan1",
+     "correct": false,
+     "dist": 0.135,
+     "src": "near"
+    },
+    {
+     "word": "金",
+     "jyutping": "gam1",
+     "correct": false,
+     "dist": 0.35,
+     "src": "mid"
+    },
+    {
+     "word": "音",
+     "jyutping": "jam1",
+     "correct": true,
+     "dist": 0.0,
+     "src": "target"
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "pair_id": "P13",
+   "family": "C",
+   "prompt_word": "心",
+   "prompt_jyutping": "sam1",
+   "options": [
+    {
+     "word": "身",
+     "jyutping": "san1",
+     "correct": false,
+     "dist": 0.135,
+     "src": "near"
+    },
+    {
+     "word": "金",
+     "jyutping": "gam1",
+     "correct": false,
+     "dist": 0.35,
+     "src": "mid"
+    },
+    {
+     "word": "心",
+     "jyutping": "sam1",
+     "correct": true,
+     "dist": 0.0,
+     "src": "target"
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "pair_id": "P27",
+   "family": "E",
+   "prompt_word": "兵",
+   "prompt_jyutping": "bing1",
+   "options": [
+    {
+     "word": "兵",
+     "jyutping": "bing1",
+     "correct": true,
+     "dist": 0.0,
+     "src": "target"
+    },
+    {
+     "word": "名",
+     "jyutping": "meng2",
+     "correct": false,
+     "dist": 0.63,
+     "src": "mid"
+    },
+    {
+     "word": "病",
+     "jyutping": "bing6",
+     "correct": false,
+     "dist": 0.2,
+     "src": "near"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "pair_id": "P07",
+   "family": "B",
+   "prompt_word": "完成/成功",
+   "prompt_jyutping": "sing4",
+   "options": [
+    {
+     "word": "完成/成功",
+     "jyutping": "sing4",
+     "correct": true,
+     "dist": 0.0,
+     "src": "target"
+    },
+    {
+     "word": "上",
+     "jyutping": "soeng5",
+     "correct": false,
+     "dist": 0.23500000000000001,
+     "src": "mid"
+    },
+    {
+     "word": "琴",
+     "jyutping": "kam4",
+     "correct": false,
+     "dist": 0.35,
+     "src": "far"
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "pair_id": "P12",
+   "family": "C",
+   "prompt_word": "三",
+   "prompt_jyutping": "saam1",
+   "options": [
+    {
+     "word": "山",
+     "jyutping": "saan1",
+     "correct": false,
+     "dist": 0.135,
+     "src": "near"
+    },
+    {
+     "word": "三",
+     "jyutping": "saam1",
+     "correct": true,
+     "dist": 0.0,
+     "src": "target"
+    },
+    {
+     "word": "音",
+     "jyutping": "jam1",
+     "correct": false,
+     "dist": 0.53,
+     "src": "mid"
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "pair_id": "P26",
+   "family": "E",
+   "prompt_word": "平",
+   "prompt_jyutping": "ping4",
+   "options": [
+    {
+     "word": "名",
+     "jyutping": "meng2",
+     "correct": false,
+     "dist": 0.73,
+     "src": "mid"
+    },
+    {
+     "word": "商",
+     "jyutping": "soeng1",
+     "correct": false,
+     "dist": 0.685,
+     "src": "far"
+    },
+    {
+     "word": "平",
+     "jyutping": "ping4",
+     "correct": true,
+     "dist": 0.0,
+     "src": "target"
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "pair_id": "P05",
+   "family": "A",
+   "prompt_word": "月",
+   "prompt_jyutping": "jyut6",
+   "options": [
+    {
+     "word": "远",
+     "jyutping": "jyun5",
+     "correct": false,
+     "dist": 0.28,
+     "src": "mid"
+    },
+    {
+     "word": "月",
+     "jyutping": "jyut6",
+     "correct": true,
+     "dist": 0.0,
+     "src": "target"
+    },
+    {
+     "word": "热",
+     "jyutping": "jit6",
+     "correct": false,
+     "dist": 0.09,
+     "src": "near"
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "pair_id": "P24",
+   "family": "E",
+   "prompt_word": "声",
+   "prompt_jyutping": "sing1",
+   "options": [
+    {
+     "word": "元",
+     "jyutping": "jyun4",
+     "correct": false,
+     "dist": 0.6399999999999999,
+     "src": "far"
+    },
+    {
+     "word": "名",
+     "jyutping": "meng2",
+     "correct": false,
+     "dist": 0.63,
+     "src": "mid"
+    },
+    {
+     "word": "声",
+     "jyutping": "sing1",
+     "correct": true,
+     "dist": 0.0,
+     "src": "target"
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "pair_id": "P14",
+   "family": "C",
+   "prompt_word": "金",
+   "prompt_jyutping": "gam1",
+   "options": [
+    {
+     "word": "林",
+     "jyutping": "lam4",
+     "correct": false,
+     "dist": 0.55,
+     "src": "mid"
+    },
+    {
+     "word": "间",
+     "jyutping": "gaan1",
+     "correct": false,
+     "dist": 0.135,
+     "src": "near"
+    },
+    {
+     "word": "金",
+     "jyutping": "gam1",
+     "correct": true,
+     "dist": 0.0,
+     "src": "target"
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "pair_id": "P16",
+   "family": "C",
+   "prompt_word": "男",
+   "prompt_jyutping": "naam4",
+   "options": [
+    {
+     "word": "男",
+     "jyutping": "naam4",
+     "correct": true,
+     "dist": 0.0,
+     "src": "target"
+    },
+    {
+     "word": "林",
+     "jyutping": "lam4",
+     "correct": false,
+     "dist": 0.53,
+     "src": "mid"
+    },
+    {
+     "word": "难",
+     "jyutping": "naan4",
+     "correct": false,
+     "dist": 0.135,
+     "src": "near"
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "pair_id": "P29",
+   "family": "G",
+   "prompt_word": "我",
+   "prompt_jyutping": "ngo5",
+   "options": [
+    {
+     "word": "硬",
+     "jyutping": "ngaang6",
+     "correct": false,
+     "dist": 0.1,
+     "src": "mid"
+    },
+    {
+     "word": "我",
+     "jyutping": "ngo5",
+     "correct": true,
+     "dist": 0.0,
+     "src": "target"
+    },
+    {
+     "word": "柯",
+     "jyutping": "o1",
+     "correct": false,
+     "dist": 0.55,
+     "src": "near"
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "pair_id": "P25",
+   "family": "E",
+   "prompt_word": "名/明",
+   "prompt_jyutping": "meng2",
+   "options": [
+    {
+     "word": "名/明",
+     "jyutping": "meng2",
+     "correct": true,
+     "dist": 0.0,
+     "src": "target"
+    },
+    {
+     "word": "兵",
+     "jyutping": "bing1",
+     "correct": false,
+     "dist": 0.63,
+     "src": "mid"
+    },
+    {
+     "word": "劝",
+     "jyutping": "hyun3",
+     "correct": false,
+     "dist": 0.5399999999999999,
+     "src": "far"
+    }
+   ]
+  }
+ ],
+ "answer_key": [
+  "C",
+  "C",
+  "A",
+  "A",
+  "B",
+  "C",
+  "B",
+  "C",
+  "C",
+  "A",
+  "B",
+  "A"
+ ],
+ "families_used": [
+  "C",
+  "E",
+  "B",
+  "A",
+  "G"
+ ]
+}

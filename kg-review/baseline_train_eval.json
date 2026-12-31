@@ -1,0 +1,182 @@
+{
+ "metrics": {
+  "label": "baseline_train",
+  "split": "train",
+  "n": 80,
+  "correct": 56,
+  "acc": 0.7,
+  "parse_errors": 6,
+  "duplicate_recall": 0.5,
+  "duplicate_precision": 0.722
+ },
+ "errors": [
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的智慧宫.md",
+   "b": "References/Humanities/阿拉伯帝国黄金时代的知识传播.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Business/Airbnb 的双边市场.md",
+   "b": "References/Business/Airbnb 的网络效应.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/历史/法国大革命的激进螺旋.md",
+   "b": "References/Humanities/社会学/法国大革命激进化的制度逻辑.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/西班牙帝国的黄金陷阱.md",
+   "b": "References/Humanities/西班牙无敌舰队衰落的金融根源.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Science/密码学基础.md",
+   "b": "References/Technology/密码学与信息安全.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/古罗马的土地改革与平民斗争.md",
+   "b": "References/Humanities/社会学/罗马共和国的公民兵制到职业军制转变.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/汉尼拔翻越阿尔卑斯山的战略赌注.md",
+   "b": "References/Humanities/汉尼拔远征的战略误判.md",
+   "shared": 7,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/社会学/法国大革命的制度崩溃逻辑.md",
+   "b": "References/Humanities/社会学/法国旧制度的路径依赖.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/社会学/罗马共和国的公民兵制到职业军制转变.md",
+   "b": "References/Humanities/罗马共和国向帝制的和平过渡.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的智慧宫.md",
+   "b": "References/Humanities/阿拉伯帝国的科学翻译运动.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/社会学/法国大革命中的恐怖统治逻辑.md",
+   "b": "References/Humanities/社会学/法国大革命激进化的制度逻辑.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/马穆鲁克王朝的军事制度创新.md",
+   "b": "References/Humanities/马穆鲁克王朝的制度僵化.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/1929大萧条的全球传导机制.md",
+   "b": "References/Humanities/社会学/1929大萧条的制度根源.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-0829-going-to-the-post-office.md",
+   "b": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-626-at-the-post-office.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/宋朝商业革命与制度约束.md",
+   "b": "References/Humanities/社会学/宋朝的商业革命与制度困境.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/历史/安史之乱：唐朝由盛转衰的制度拐点.md",
+   "b": "References/Humanities/唐朝安史之乱的系统性原因.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/古希腊城邦的民主实验与局限.md",
+   "b": "References/Humanities/社会学/雅典民主制度的内在矛盾.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的科学繁荣与衰落.md",
+   "b": "References/Humanities/阿拉伯帝国的翻译运动与科学繁荣.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Human/框架效应认知偏差与决策.md",
+   "b": "References/Human/现状偏误.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/历史/帖木儿帝国的军事创新与短命原因.md",
+   "b": "References/Humanities/帖木儿帝国的闪电征服与短命遗产.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/西班牙帝国的黄金陷阱.md",
+   "b": "References/Humanities/西班牙金币潮汐与大西洋贸易.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Business/网络效应与平台经济.md",
+   "b": "References/Business/网络效应与梅特卡夫定律——平台经济的价值增长逻辑.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Human/焦虑障碍—威胁与回避.md",
+   "b": "References/Human/焦虑障碍—广泛与CBT.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/政治经济/伊斯兰黄金时代的知识传播.md",
+   "b": "References/Humanities/阿拉伯百年翻译运动的兴衰.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  }
+ ]
+}

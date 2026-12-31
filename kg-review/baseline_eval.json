@@ -1,0 +1,140 @@
+{
+ "metrics": {
+  "label": "baseline",
+  "split": "test",
+  "n": 50,
+  "correct": 32,
+  "acc": 0.64,
+  "parse_errors": 7,
+  "duplicate_recall": 0.438,
+  "duplicate_precision": 0.778
+ },
+ "errors": [
+  {
+   "a": "References/Humanities/历史/阿兹特克帝国的崩溃.md",
+   "b": "References/Humanities/阿兹特克帝国的贡赋体系崩溃.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/雅典帝国内部的财政困境.md",
+   "b": "References/Humanities/雅典帝国提洛同盟的霸权逻辑.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Business/罗马共和国向帝国的权力集中.md",
+   "b": "References/People/庞培.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/荷兰共和国的商业资本主义.md",
+   "b": "References/Humanities/荷兰共和国的黄金时代制度.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/政治经济/伊斯兰黄金时代的知识传播.md",
+   "b": "References/Humanities/阿拉伯文明的黄金时代.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/郑和下西洋为何中断.md",
+   "b": "References/Humanities/郑和下西洋的财政逻辑.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/古罗马共和国的阶级斗争.md",
+   "b": "References/Humanities/历史/古罗马的土地改革与平民斗争.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Technology/Agent/Agent-Memory系统全生命周期系统特征分析.md",
+   "b": "References/Technology/Agent/Agent-Memory论文精读.md",
+   "shared": 6,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的智慧宫.md",
+   "b": "References/Humanities/历史/阿拔斯王朝翻译运动的制度保障.md",
+   "shared": 6,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/十字军东征的宗教与经济动因.md",
+   "b": "References/Humanities/历史/十字军东征的系统性分析.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/帖木儿帝国的军事创新与短命原因.md",
+   "b": "References/Humanities/历史/帖木儿帝国的军事技术.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/汉尼拔战略决策的博弈分析.md",
+   "b": "References/Humanities/历史/汉尼拔的战略赌注与罗马的制度韧性.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/灯挂椅—搭脑与轻巧.md",
+   "b": "References/Humanities/衣架—搭脑与陈设.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/印加帝国的无文字统治.md",
+   "b": "References/Humanities/历史/印加帝国的崩溃.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Business/西班牙哈布斯堡王朝的资源诅咒.md",
+   "b": "References/Humanities/西班牙哈布斯堡王朝的通胀陷阱.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Technology/并发与并行.md",
+   "b": "References/Technology/并发编程.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/中世纪伊斯兰世界的科学繁荣.md",
+   "b": "References/Humanities/阿拉伯帝国的翻译运动与科学繁荣.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/历史/阿拔斯王朝翻译运动的制度保障.md",
+   "b": "References/Humanities/政治经济/阿拉伯帝国的知识翻译运动.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  }
+ ]
+}

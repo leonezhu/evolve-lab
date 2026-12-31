@@ -1,0 +1,916 @@
+{
+ "train": [
+  {
+   "i": 429,
+   "a": "References/Science/伊辛模型—相变的极简模型.md",
+   "b": "References/Science/重整化群—为什么微观细节不重要.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 128,
+   "a": "References/Humanities/文艺复兴意大利的城邦竞争.md",
+   "b": "References/Humanities/社会学/文艺复兴时期的意大利城邦竞争.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 62,
+   "a": "References/Humanities/希波战争：自由与帝国的悖论.md",
+   "b": "References/Humanities/雅典帝国提洛同盟的霸权逻辑.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 280,
+   "a": "References/Humanities/伊斯兰黄金时代.md",
+   "b": "References/Humanities/历史/阿拔斯王朝翻译运动的制度保障.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 174,
+   "a": "References/Technology/Agent/Agent人类偏好学习.md",
+   "b": "References/Technology/Agent/人类反馈收集设计.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 233,
+   "a": "References/Humanities/历史/中亚草原走廊的战略意义.md",
+   "b": "References/Humanities/政治经济/丝路贸易与文明传播.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 374,
+   "a": "References/Humanities/冠—冠梁与等级.md",
+   "b": "References/Humanities/履—单底与礼制.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 297,
+   "a": "References/Humanities/伊斯兰黄金时代的智慧宫.md",
+   "b": "References/Humanities/阿拉伯帝国黄金时代的知识传播.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 302,
+   "a": "References/Humanities/伊斯兰黄金时代的科学繁荣与衰落.md",
+   "b": "References/Humanities/历史/阿拔斯王朝翻译运动的制度保障.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 38,
+   "a": "References/Business/Airbnb 的双边市场.md",
+   "b": "References/Business/Airbnb 的网络效应.md",
+   "shared": 5,
+   "label": "duplicate"
+  },
+  {
+   "i": 169,
+   "a": "References/Business/合作博弈.md",
+   "b": "References/Humanities/重复博弈与囚徒困境.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 117,
+   "a": "References/Humanities/历史/法国大革命的激进螺旋.md",
+   "b": "References/Humanities/社会学/法国大革命激进化的制度逻辑.md",
+   "shared": 5,
+   "label": "duplicate"
+  },
+  {
+   "i": 467,
+   "a": "References/Humanities/历史/1453年君士坦丁堡陷落的多维分析.md",
+   "b": "References/Humanities/历史/君士坦丁堡陷落与中世纪的终结.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 236,
+   "a": "References/Humanities/蒙古帝国的组织创新.md",
+   "b": "References/Humanities/蒙古驿站系统的信息传递.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 122,
+   "a": "References/Humanities/历史/帖木儿帝国的军事创新与短命原因.md",
+   "b": "References/Humanities/社会学/帖木儿帝国的军事天才与短暂遗产.md",
+   "shared": 5,
+   "label": "duplicate"
+  },
+  {
+   "i": 208,
+   "a": "References/Humanities/伯罗奔尼撒战争中的雅典海军霸权.md",
+   "b": "References/Humanities/古希腊城邦制的碎片化诅咒.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 448,
+   "a": "References/Humanities/西班牙帝国的黄金陷阱.md",
+   "b": "References/Humanities/西班牙无敌舰队衰落的金融根源.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 22,
+   "a": "References/Humanities/伊斯兰黄金时代的智慧宫.md",
+   "b": "References/Humanities/阿拉伯帝国的翻译运动与科学繁荣.md",
+   "shared": 6,
+   "label": "duplicate"
+  },
+  {
+   "i": 285,
+   "a": "References/Science/密码学基础.md",
+   "b": "References/Technology/密码学与信息安全.md",
+   "shared": 5,
+   "label": "duplicate"
+  },
+  {
+   "i": 175,
+   "a": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-037-ordering-coffee.md",
+   "b": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-701-ordering-coffee.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 507,
+   "a": "References/Humanities/历史/古罗马的土地改革与平民斗争.md",
+   "b": "References/Humanities/社会学/罗马共和国的公民兵制到职业军制转变.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 517,
+   "a": "References/Business/商业分析/Palantir 的政府AI合同.md",
+   "b": "References/Business/商业分析/Palantir 的政府数据.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 0,
+   "a": "References/Humanities/汉尼拔翻越阿尔卑斯山的战略赌注.md",
+   "b": "References/Humanities/汉尼拔远征的战略误判.md",
+   "shared": 7,
+   "label": "duplicate"
+  },
+  {
+   "i": 367,
+   "a": "References/Humanities/社会学/法国大革命的制度崩溃逻辑.md",
+   "b": "References/Humanities/社会学/法国旧制度的路径依赖.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 503,
+   "a": "References/Humanities/历史/古罗马的保民官制度.md",
+   "b": "References/Humanities/历史/罗马共和国的危机与独裁倾向.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 303,
+   "a": "References/Humanities/伊斯兰黄金时代的科学繁荣与衰落.md",
+   "b": "References/Humanities/阿拉伯帝国的科学翻译运动.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 221,
+   "a": "References/Humanities/社会学/雅典提洛同盟的帝国化.md",
+   "b": "References/Humanities/雅典帝国内部的财政困境.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 155,
+   "a": "References/Business/央行货币政策对个人投资的影响——量化宽松与紧缩周期.md",
+   "b": "References/Business/菲利普斯曲线.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 482,
+   "a": "References/Humanities/历史/拜占庭海军传统的兴衰.md",
+   "b": "References/Humanities/历史/拜占庭海军的衰落与地中海霸权转移.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 74,
+   "a": "References/Humanities/帖木儿帝国的短命征服.md",
+   "b": "References/Humanities/帖木儿帝国的闪电征服与短命遗产.md",
+   "shared": 5,
+   "label": "duplicate"
+  },
+  {
+   "i": 508,
+   "a": "References/Humanities/历史/罗马共和国晚期的政治暴力升级.md",
+   "b": "References/Humanities/社会学/罗马共和国向帝国的转型.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 220,
+   "a": "References/Humanities/社会学/古希腊城邦制度的内在矛盾.md",
+   "b": "References/Humanities/社会学/雅典提洛同盟的帝国化.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 237,
+   "a": "References/Humanities/蒙古西征与欧亚秩序重组.md",
+   "b": "References/Humanities/蒙古驿站系统的信息传递.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 171,
+   "a": "References/Technology/2026-10-06-检索准确率差一倍-瓶颈在召回不在排序.md",
+   "b": "References/Technology/2026-10-07-同样一份记忆准确率差45个点差距在检索策略不在索引.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 329,
+   "a": "References/Humanities/社会学/罗马共和国的公民兵制到职业军制转变.md",
+   "b": "References/Humanities/罗马共和国向帝制的和平过渡.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 99,
+   "a": "References/Humanities/伊斯兰黄金时代的智慧宫.md",
+   "b": "References/Humanities/阿拉伯帝国的科学翻译运动.md",
+   "shared": 5,
+   "label": "duplicate"
+  },
+  {
+   "i": 61,
+   "a": "References/Humanities/希波战争：自由与帝国的悖论.md",
+   "b": "References/Humanities/社会学/古希腊城邦制度的内在矛盾.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 490,
+   "a": "References/Business/罗马共和国向帝国转型的制度代价.md",
+   "b": "References/Humanities/社会学/罗马共和国晚期军事改革.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 118,
+   "a": "References/Humanities/社会学/法国大革命中的恐怖统治逻辑.md",
+   "b": "References/Humanities/社会学/法国大革命激进化的制度逻辑.md",
+   "shared": 5,
+   "label": "duplicate"
+  },
+  {
+   "i": 199,
+   "a": "References/Business/信息不对称与市场效率.md",
+   "b": "References/Business/分离均衡.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 289,
+   "a": "References/Technology/2026-10-02-两个框架被合并成一个是品类收敛的证据.md",
+   "b": "References/Technology/Microsoft Agent Framework 1.0 GA.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 406,
+   "a": "References/Humanities/历史/马穆鲁克王朝的军事制度创新.md",
+   "b": "References/Humanities/马穆鲁克王朝的制度僵化.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 385,
+   "a": "References/Humanities/法国大革命的经济导火索.md",
+   "b": "References/Humanities/社会学/法国旧制度的路径依赖.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 129,
+   "a": "References/Humanities/文艺复兴的佛罗伦萨银行家网络.md",
+   "b": "References/People/洛伦佐·德·美第奇.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 151,
+   "a": "References/Humanities/古希腊城邦的民主实验与局限.md",
+   "b": "References/Humanities/希腊古典时代的文化爆发条件.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 178,
+   "a": "References/Humanities/1929大萧条的全球传导机制.md",
+   "b": "References/Humanities/社会学/1929大萧条的制度根源.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 91,
+   "a": "References/Humanities/十字军东征的宗教狂热与经济动机.md",
+   "b": "References/Humanities/十字军东征的意外后果.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 127,
+   "a": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-0829-going-to-the-post-office.md",
+   "b": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-626-at-the-post-office.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 69,
+   "a": "References/Humanities/古希腊城邦的民主实验与局限.md",
+   "b": "References/Humanities/雅典民主制的直接参与模式.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 247,
+   "a": "References/Humanities/宋朝商业革命与制度约束.md",
+   "b": "References/Humanities/社会学/宋朝的商业革命与制度困境.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 246,
+   "a": "References/Humanities/宋朝商业革命与制度约束.md",
+   "b": "References/Humanities/宋朝的经济革命与军事困境.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 71,
+   "a": "References/Humanities/历史/安史之乱：唐朝由盛转衰的制度拐点.md",
+   "b": "References/Humanities/唐朝安史之乱的系统性原因.md",
+   "shared": 5,
+   "label": "duplicate"
+  },
+  {
+   "i": 152,
+   "a": "References/Humanities/古希腊城邦的民主实验与局限.md",
+   "b": "References/Humanities/社会学/雅典民主制度的内在矛盾.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 123,
+   "a": "References/Humanities/历史/帖木儿的军事创新与帝国幻梦.md",
+   "b": "References/Humanities/帖木儿帝国的闪电征服与短命遗产.md",
+   "shared": 5,
+   "label": "duplicate"
+  },
+  {
+   "i": 260,
+   "a": "References/Humanities/历史/汉尼拔的战略赌注与罗马的制度韧性.md",
+   "b": "References/Humanities/历史/罗马对迦太基的三次布匿战争.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 101,
+   "a": "References/Humanities/伊斯兰黄金时代的科学繁荣与衰落.md",
+   "b": "References/Humanities/阿拉伯帝国的翻译运动与科学繁荣.md",
+   "shared": 5,
+   "label": "duplicate"
+  },
+  {
+   "i": 207,
+   "a": "References/Humanities/伯罗奔尼撒战争中的雅典海军霸权.md",
+   "b": "References/Humanities/古希腊城邦制度的兴衰.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 403,
+   "a": "References/Humanities/玛雅文明的突然崩溃.md",
+   "b": "References/Humanities/玛雅文明突然崩溃的多重原因.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 466,
+   "a": "References/Human/框架效应认知偏差与决策.md",
+   "b": "References/Human/现状偏误.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 121,
+   "a": "References/Humanities/历史/帖木儿帝国的军事创新与短命原因.md",
+   "b": "References/Humanities/帖木儿帝国的闪电征服与短命遗产.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 378,
+   "a": "References/Humanities/栏杆—望柱与寻杖.md",
+   "b": "References/Humanities/瓦作—筒瓦与屋面.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 273,
+   "a": "References/Human/八种无效的选择方式.md",
+   "b": "References/Human/根本-主要-次级选择.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 474,
+   "a": "References/Business/行为金融学认知偏差如何驱动市场.md",
+   "b": "References/Human/现状偏误.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 444,
+   "a": "References/Business/西班牙帝国从黄金到衰退的悖论.md",
+   "b": "References/Humanities/西班牙无敌舰队衰落的金融根源.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 301,
+   "a": "References/Humanities/伊斯兰黄金时代的科学传播.md",
+   "b": "References/Humanities/阿拉伯文明的黄金时代.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 407,
+   "a": "References/People/安东·蔡林格.md",
+   "b": "References/People/阿兰·阿斯佩.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 398,
+   "a": "References/Humanities/历史/帖木儿的军事创新与帝国幻梦.md",
+   "b": "References/Humanities/社会学/帖木儿帝国的军事天才与短暂遗产.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 449,
+   "a": "References/Humanities/西班牙帝国的黄金陷阱.md",
+   "b": "References/Humanities/西班牙金币潮汐与大西洋贸易.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 416,
+   "a": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-0523-rent-apartment.md",
+   "b": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-297-rent-apartment.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 168,
+   "a": "References/Business/网络效应与平台经济.md",
+   "b": "References/Business/网络效应与梅特卡夫定律——平台经济的价值增长逻辑.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 388,
+   "a": "References/Humanities/家园地理-平陆运河·广西等了一千年的出海口.md",
+   "b": "References/Humanities/家园地理-梅关的水路断点.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 159,
+   "a": "References/Technology/2026-10-01-基准的出现是领域成熟的迟到信号.md",
+   "b": "References/Technology/2026-10-03-榜单二三名的差距比冠亚军小七倍说明赛道还没分化.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 372,
+   "a": "References/Humanities/雅典民主制的直接参与模式.md",
+   "b": "References/Humanities/雅典民主制的短期决策陷阱.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 341,
+   "a": "References/Human/焦虑障碍—威胁与回避.md",
+   "b": "References/Human/焦虑障碍—广泛与CBT.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 203,
+   "a": "References/Humanities/希波战争：自由与帝国的悖论.md",
+   "b": "References/People/伯里克利.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 287,
+   "a": "References/Business/2026-10-16-反击的正当性决定它的强度这才是巨头封杀-AI-助手比封杀-3Q-更彻底的原因.md",
+   "b": "References/Technology/豆包AI 手机助手引发的思考.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 259,
+   "a": "References/Humanities/历史/汉尼拔的战略抉择与罗马的胜利逻辑.md",
+   "b": "References/Humanities/迦太基与罗马的贸易战.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 276,
+   "a": "References/Humanities/政治经济/伊斯兰黄金时代的知识传播.md",
+   "b": "References/Humanities/阿拉伯百年翻译运动的兴衰.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 352,
+   "a": "References/Humanities/历史/法国绝对君主制的制度僵化.md",
+   "b": "References/Humanities/社会学/法国大革命的制度崩溃逻辑.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 304,
+   "a": "References/Humanities/伊斯兰黄金时代的科学繁荣与衰落.md",
+   "b": "References/Humanities/阿拉伯帝国黄金时代的知识传播.md",
+   "shared": 4,
+   "label": "complement"
+  }
+ ],
+ "test": [
+  {
+   "i": 389,
+   "a": "References/Humanities/历史/阿兹特克帝国的崩溃.md",
+   "b": "References/Humanities/阿兹特克帝国的贡赋体系崩溃.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 223,
+   "a": "References/Humanities/雅典帝国内部的财政困境.md",
+   "b": "References/Humanities/雅典帝国提洛同盟的霸权逻辑.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 489,
+   "a": "References/Business/罗马共和国向帝国的权力集中.md",
+   "b": "References/People/庞培.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 248,
+   "a": "References/Humanities/宋朝的商业革命.md",
+   "b": "References/Humanities/宋朝的经济革命与军事困境.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 140,
+   "a": "References/Language Learning/外企工作英语实战手册.md",
+   "b": "References/Language Learning/职场英语.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 275,
+   "a": "References/Humanities/荷兰共和国的商业资本主义.md",
+   "b": "References/Humanities/荷兰共和国的黄金时代制度.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 432,
+   "a": "References/Technology/TCC—预留确认与取消.md",
+   "b": "References/Technology/分布式事务—2PC与TCC.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 18,
+   "a": "References/Business/大英帝国的金本位霸权.md",
+   "b": "References/Humanities/社会学/大英帝国的金本位制度.md",
+   "shared": 6,
+   "label": "duplicate"
+  },
+  {
+   "i": 317,
+   "a": "References/Humanities/政治经济/伊斯兰黄金时代的知识传播.md",
+   "b": "References/Humanities/阿拉伯文明的黄金时代.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 53,
+   "a": "References/Humanities/郑和下西洋为何中断.md",
+   "b": "References/Humanities/郑和下西洋的财政逻辑.md",
+   "shared": 5,
+   "label": "duplicate"
+  },
+  {
+   "i": 64,
+   "a": "References/Humanities/伯罗奔尼撒战争中的雅典海军霸权.md",
+   "b": "References/Humanities/希波战争：自由与帝国的悖论.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 156,
+   "a": "References/Business/治理.md",
+   "b": "References/Humanities/产权理论.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 331,
+   "a": "References/Humanities/历史/古罗马共和国的阶级斗争.md",
+   "b": "References/Humanities/历史/古罗马的土地改革与平民斗争.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 465,
+   "a": "References/Business/行为金融学——认知偏差如何影响投资决策.md",
+   "b": "References/Human/现状偏误.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 436,
+   "a": "References/Technology/尾延迟—p99与扇出.md",
+   "b": "References/Technology/超时预算—层级与传递.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 25,
+   "a": "References/Technology/Agent/Agent-Memory系统全生命周期系统特征分析.md",
+   "b": "References/Technology/Agent/Agent-Memory论文精读.md",
+   "shared": 6,
+   "label": "duplicate"
+  },
+  {
+   "i": 21,
+   "a": "References/Humanities/伊斯兰黄金时代的智慧宫.md",
+   "b": "References/Humanities/历史/阿拔斯王朝翻译运动的制度保障.md",
+   "shared": 6,
+   "label": "duplicate"
+  },
+  {
+   "i": 362,
+   "a": "References/Humanities/历史/宋朝火药武器的军事革命与制度约束.md",
+   "b": "References/Humanities/历史/宋朝的火药革命与制度约束.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 382,
+   "a": "References/Humanities/十字军东征的宗教与经济动因.md",
+   "b": "References/Humanities/历史/十字军东征的系统性分析.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 394,
+   "a": "References/Humanities/历史/帖木儿帝国的军事创新与短命原因.md",
+   "b": "References/Humanities/历史/帖木儿帝国的军事技术.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 483,
+   "a": "References/Humanities/历史/汉尼拔战略决策的博弈分析.md",
+   "b": "References/Humanities/历史/汉尼拔的战略赌注与罗马的制度韧性.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 165,
+   "a": "References/Business/Salesforce 的 SaaS 帝国.md",
+   "b": "References/Business/Salesforce 的企业并购.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 321,
+   "a": "References/Humanities/阿拉伯帝国黄金时代的知识传播.md",
+   "b": "References/Humanities/阿拉伯百年翻译运动的兴衰.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 242,
+   "a": "References/Humanities/历史/宋朝财政制度的创新与局限.md",
+   "b": "References/Humanities/宋朝商业革命与制度约束.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 346,
+   "a": "References/Humanities/历史/清朝康乾盛世的制度陷阱.md",
+   "b": "References/Humanities/清朝闭关锁国与康乾盛世的制度陷阱.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 46,
+   "a": "References/Business/WhatsApp 的无广告哲学.md",
+   "b": "References/Business/WhatsApp 的无广告策略.md",
+   "shared": 5,
+   "label": "duplicate"
+  },
+  {
+   "i": 29,
+   "a": "References/Language Learning/每日英语/日志/每日英语-2026-06-29.md",
+   "b": "References/Language Learning/每日英语/日志/每日英语-2026-08-03.md",
+   "shared": 6,
+   "label": "complement"
+  },
+  {
+   "i": 209,
+   "a": "References/Humanities/伯罗奔尼撒战争中的雅典海军霸权.md",
+   "b": "References/Humanities/社会学/古希腊城邦制度的内在矛盾.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 437,
+   "a": "References/Technology/Scene-Sensing-Quick-Start.md",
+   "b": "References/Technology/Scene-Sensing-Solution-Xiaomi-MacBook.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 364,
+   "a": "References/Humanities/历史/法国大革命的激进螺旋.md",
+   "b": "References/Humanities/法国大革命的社会爆炸.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 164,
+   "a": "References/Business/目标管理(MBO).md",
+   "b": "References/Humanities/绩效管理 - OKR、KPI、平衡计分卡、360度反馈。指标驱动行为——激励扭曲的风险.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 2,
+   "a": "References/Humanities/中世纪伊斯兰世界的科学繁荣.md",
+   "b": "References/Humanities/伊斯兰黄金时代的科学繁荣与衰落.md",
+   "shared": 7,
+   "label": "duplicate"
+  },
+  {
+   "i": 380,
+   "a": "References/Humanities/灯挂椅—搭脑与轻巧.md",
+   "b": "References/Humanities/衣架—搭脑与陈设.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 107,
+   "a": "References/Humanities/印加帝国的无文字统治.md",
+   "b": "References/Humanities/历史/印加帝国的崩溃.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 440,
+   "a": "References/Business/西班牙哈布斯堡王朝的资源诅咒.md",
+   "b": "References/Humanities/西班牙哈布斯堡王朝的通胀陷阱.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 515,
+   "a": "References/Humanities/社会学/罗马共和国向帝国的转型.md",
+   "b": "References/Humanities/马略改革.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 332,
+   "a": "References/Humanities/历史/古罗马共和国的阶级斗争.md",
+   "b": "References/Humanities/历史/罗马共和国的危机与独裁倾向.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 509,
+   "a": "References/Humanities/历史/罗马共和国晚期的政治暴力升级.md",
+   "b": "References/Humanities/社会学/罗马共和国晚期军事改革.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 31,
+   "a": "References/Humanities/布匿战争中的战略博弈.md",
+   "b": "References/Humanities/社会学/布匿战争中的罗马军事制度改革.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 286,
+   "a": "References/Technology/并发与并行.md",
+   "b": "References/Technology/并发编程.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 19,
+   "a": "References/Humanities/宋朝的经济革命与军事困境.md",
+   "b": "References/Humanities/社会学/宋朝的商业革命与制度困境.md",
+   "shared": 6,
+   "label": "duplicate"
+  },
+  {
+   "i": 94,
+   "a": "References/Humanities/中世纪伊斯兰世界的科学繁荣.md",
+   "b": "References/Humanities/阿拉伯帝国的翻译运动与科学繁荣.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 187,
+   "a": "References/Humanities/历史/明朝灭亡的多重制度性原因.md",
+   "b": "References/Humanities/明清之际的小冰河期与王朝更替.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 349,
+   "a": "References/Humanities/历史/阿拔斯王朝翻译运动的制度保障.md",
+   "b": "References/Humanities/政治经济/阿拉伯帝国的知识翻译运动.md",
+   "shared": 4,
+   "label": "duplicate"
+  },
+  {
+   "i": 124,
+   "a": "References/Humanities/历史/玛雅文明的崩溃与气候灾难.md",
+   "b": "References/Humanities/玛雅文明的突然崩溃.md",
+   "shared": 5,
+   "label": "duplicate"
+  },
+  {
+   "i": 391,
+   "a": "References/Humanities/政治经济/阿兹特克帝国的人祭政治.md",
+   "b": "References/Humanities/阿兹特克帝国的贡金体系崩溃.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 87,
+   "a": "References/Business/日本战国大名的财政管理.md",
+   "b": "References/Humanities/社会学/日本战国大名的制度竞争.md",
+   "shared": 5,
+   "label": "complement"
+  },
+  {
+   "i": 292,
+   "a": "References/Technology/life-guide-2026-01-08.md",
+   "b": "References/Technology/life-guide-2026-01-27.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 356,
+   "a": "References/Humanities/阿拉伯帝国的崛起与伊斯兰黄金时代.md",
+   "b": "References/Humanities/阿拉伯帝国的裂解逻辑.md",
+   "shared": 4,
+   "label": "complement"
+  },
+  {
+   "i": 506,
+   "a": "References/Humanities/历史/古罗马的土地改革与平民斗争.md",
+   "b": "References/Humanities/社会学/罗马共和国晚期军事改革.md",
+   "shared": 4,
+   "label": "complement"
+  }
+ ]
+}

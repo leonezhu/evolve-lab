@@ -1,0 +1,189 @@
+{
+ "metrics": {
+  "label": "gen3_g3c_anti_title",
+  "split": "train",
+  "n": 80,
+  "correct": 55,
+  "acc": 0.6875,
+  "parse_errors": 6,
+  "duplicate_recall": 0.346,
+  "duplicate_precision": 0.818
+ },
+ "errors": [
+  {
+   "a": "References/Humanities/文艺复兴意大利的城邦竞争.md",
+   "b": "References/Humanities/社会学/文艺复兴时期的意大利城邦竞争.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的智慧宫.md",
+   "b": "References/Humanities/阿拉伯帝国黄金时代的知识传播.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的科学繁荣与衰落.md",
+   "b": "References/Humanities/历史/阿拔斯王朝翻译运动的制度保障.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Business/Airbnb 的双边市场.md",
+   "b": "References/Business/Airbnb 的网络效应.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/法国大革命的激进螺旋.md",
+   "b": "References/Humanities/社会学/法国大革命激进化的制度逻辑.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/蒙古帝国的组织创新.md",
+   "b": "References/Humanities/蒙古驿站系统的信息传递.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/西班牙帝国的黄金陷阱.md",
+   "b": "References/Humanities/西班牙无敌舰队衰落的金融根源.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Science/密码学基础.md",
+   "b": "References/Technology/密码学与信息安全.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/汉尼拔翻越阿尔卑斯山的战略赌注.md",
+   "b": "References/Humanities/汉尼拔远征的战略误判.md",
+   "shared": 7,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/拜占庭海军传统的兴衰.md",
+   "b": "References/Humanities/历史/拜占庭海军的衰落与地中海霸权转移.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/帖木儿帝国的短命征服.md",
+   "b": "References/Humanities/帖木儿帝国的闪电征服与短命遗产.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Technology/2026-10-06-检索准确率差一倍-瓶颈在召回不在排序.md",
+   "b": "References/Technology/2026-10-07-同样一份记忆准确率差45个点差距在检索策略不在索引.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/社会学/法国大革命中的恐怖统治逻辑.md",
+   "b": "References/Humanities/社会学/法国大革命激进化的制度逻辑.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/马穆鲁克王朝的军事制度创新.md",
+   "b": "References/Humanities/马穆鲁克王朝的制度僵化.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/1929大萧条的全球传导机制.md",
+   "b": "References/Humanities/社会学/1929大萧条的制度根源.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/宋朝商业革命与制度约束.md",
+   "b": "References/Humanities/社会学/宋朝的商业革命与制度困境.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/历史/安史之乱：唐朝由盛转衰的制度拐点.md",
+   "b": "References/Humanities/唐朝安史之乱的系统性原因.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/古希腊城邦的民主实验与局限.md",
+   "b": "References/Humanities/社会学/雅典民主制度的内在矛盾.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的科学繁荣与衰落.md",
+   "b": "References/Humanities/阿拉伯帝国的翻译运动与科学繁荣.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/玛雅文明的突然崩溃.md",
+   "b": "References/Humanities/玛雅文明突然崩溃的多重原因.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/People/安东·蔡林格.md",
+   "b": "References/People/阿兰·阿斯佩.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/西班牙帝国的黄金陷阱.md",
+   "b": "References/Humanities/西班牙金币潮汐与大西洋贸易.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Human/焦虑障碍—威胁与回避.md",
+   "b": "References/Human/焦虑障碍—广泛与CBT.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Business/2026-10-16-反击的正当性决定它的强度这才是巨头封杀-AI-助手比封杀-3Q-更彻底的原因.md",
+   "b": "References/Technology/豆包AI 手机助手引发的思考.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/政治经济/伊斯兰黄金时代的知识传播.md",
+   "b": "References/Humanities/阿拉伯百年翻译运动的兴衰.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  }
+ ]
+}

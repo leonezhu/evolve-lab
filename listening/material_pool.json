@@ -1,0 +1,848 @@
+{
+  "families": {
+    "A": {
+      "name": "撮口üan拆家",
+      "mechanism": "普分 wan/yuan，粤全 jyun",
+      "difficulty": 2,
+      "pairs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "B": {
+      "name": "禅母分流",
+      "mechanism": "普卷舌ch，粤齿音s",
+      "difficulty": 2,
+      "pairs": [
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11"
+      ]
+    },
+    "C": {
+      "name": "-m尾存古",
+      "mechanism": "普全归-n",
+      "difficulty": 1,
+      "pairs": [
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "D": {
+      "name": "入声-p/-t/-k",
+      "mechanism": "普零入声",
+      "difficulty": 3,
+      "pairs": [
+        "P17",
+        "P18",
+        "P19",
+        "P20",
+        "P21",
+        "P22",
+        "P23"
+      ]
+    },
+    "E": {
+      "name": "-ing/-eng文白两读",
+      "mechanism": "同字双读",
+      "difficulty": 2,
+      "pairs": [
+        "P24",
+        "P25",
+        "P26",
+        "P27"
+      ]
+    },
+    "F": {
+      "name": "声调对立",
+      "mechanism": "普同音粤异调",
+      "difficulty": 3,
+      "pairs": [
+        "P28"
+      ]
+    },
+    "G": {
+      "name": "疑母ng存古",
+      "mechanism": "普脱落",
+      "difficulty": 1,
+      "pairs": [
+        "P29",
+        "P30",
+        "P31"
+      ]
+    },
+    "H": {
+      "name": "真撮口ü",
+      "mechanism": "syu/jyu类",
+      "difficulty": 2,
+      "pairs": [
+        "P32",
+        "P33",
+        "P34"
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "id": "P01",
+      "family": "A",
+      "target": {
+        "word": "完",
+        "jyutping": "jyun4"
+      },
+      "distractor": {
+        "word": "温",
+        "jyutping": "wan1"
+      },
+      "tested": true
+    },
+    {
+      "id": "P02",
+      "family": "A",
+      "target": {
+        "word": "元/圆/员/源",
+        "jyutping": "jyun4"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "同上"
+    },
+    {
+      "id": "P03",
+      "family": "A",
+      "target": {
+        "word": "远",
+        "jyutping": "jyun5"
+      },
+      "distractor": {
+        "word": "稳",
+        "jyutping": "wan2"
+      },
+      "tested": true
+    },
+    {
+      "id": "P04",
+      "family": "A",
+      "target": {
+        "word": "院",
+        "jyutping": "jyun6"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "院 jyun6 / 愿 jyun6 同音"
+    },
+    {
+      "id": "P05",
+      "family": "A",
+      "target": {
+        "word": "月",
+        "jyutping": "jyut6"
+      },
+      "distractor": {
+        "word": "热",
+        "jyutping": "jit6"
+      },
+      "tested": true
+    },
+    {
+      "id": "P06",
+      "family": "A",
+      "target": {
+        "word": "拳/权",
+        "jyutping": "kyun4"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "拳 kyun4 / 群 kwan4（ü vs u）"
+    },
+    {
+      "id": "P07",
+      "family": "B",
+      "target": {
+        "word": "完成/成功",
+        "jyutping": "sing4"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "成 sing4 / 星 sing1（纯调）"
+    },
+    {
+      "id": "P08",
+      "family": "B",
+      "target": {
+        "word": "盛",
+        "jyutping": "sing6"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "盛 sing6 / 成 sing4（异调）"
+    },
+    {
+      "id": "P09",
+      "family": "B",
+      "target": {
+        "word": "常/尝",
+        "jyutping": "soeng4"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "常 soeng4 / 长 coeng4（声母近亲）"
+    },
+    {
+      "id": "P10",
+      "family": "B",
+      "target": {
+        "word": "商/伤",
+        "jyutping": "soeng1"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "商 soeng1 / 相 soeng1 同音"
+    },
+    {
+      "id": "P11",
+      "family": "B",
+      "target": {
+        "word": "上",
+        "jyutping": "soeng5"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "上 soeng6 / 尚 soeng6 同音"
+    },
+    {
+      "id": "P12",
+      "family": "C",
+      "target": {
+        "word": "三",
+        "jyutping": "saam1"
+      },
+      "distractor": {
+        "word": "山",
+        "jyutping": "saan1"
+      },
+      "tested": true
+    },
+    {
+      "id": "P13",
+      "family": "C",
+      "target": {
+        "word": "心",
+        "jyutping": "sam1"
+      },
+      "distractor": {
+        "word": "身",
+        "jyutping": "san1"
+      },
+      "tested": true
+    },
+    {
+      "id": "P14",
+      "family": "C",
+      "target": {
+        "word": "金",
+        "jyutping": "gam1"
+      },
+      "distractor": {
+        "word": "间",
+        "jyutping": "gaan1"
+      },
+      "tested": true
+    },
+    {
+      "id": "P15",
+      "family": "C",
+      "target": {
+        "word": "音",
+        "jyutping": "jam1"
+      },
+      "distractor": {
+        "word": "因",
+        "jyutping": "jan1"
+      },
+      "tested": true
+    },
+    {
+      "id": "P16",
+      "family": "C",
+      "target": {
+        "word": "男",
+        "jyutping": "naam4"
+      },
+      "distractor": {
+        "word": "难",
+        "jyutping": "naan4"
+      },
+      "tested": true
+    },
+    {
+      "id": "P17",
+      "family": "D",
+      "target": {
+        "word": "十",
+        "jyutping": "sap6"
+      },
+      "distractor": {
+        "word": "蛇",
+        "jyutping": "se4"
+      },
+      "tested": true
+    },
+    {
+      "id": "P18",
+      "family": "D",
+      "target": {
+        "word": "食",
+        "jyutping": "sik6"
+      },
+      "distractor": {
+        "word": "蛇",
+        "jyutping": "se4"
+      },
+      "tested": true
+    },
+    {
+      "id": "P19",
+      "family": "D",
+      "target": {
+        "word": "一",
+        "jyutping": "jat1"
+      },
+      "distractor": {
+        "word": "烟",
+        "jyutping": "jin1"
+      },
+      "tested": true
+    },
+    {
+      "id": "P20",
+      "family": "D",
+      "target": {
+        "word": "八",
+        "jyutping": "baat3"
+      },
+      "distractor": {
+        "word": "巴",
+        "jyutping": "baa1"
+      },
+      "tested": true
+    },
+    {
+      "id": "P21",
+      "family": "D",
+      "target": {
+        "word": "白",
+        "jyutping": "baak6"
+      },
+      "distractor": {
+        "word": "排",
+        "jyutping": "paai4"
+      },
+      "tested": true
+    },
+    {
+      "id": "P22",
+      "family": "D",
+      "target": {
+        "word": "六",
+        "jyutping": "luk6"
+      },
+      "distractor": {
+        "word": "路",
+        "jyutping": "lou6"
+      },
+      "tested": true
+    },
+    {
+      "id": "P23",
+      "family": "D",
+      "target": {
+        "word": "国",
+        "jyutping": "gwok3"
+      },
+      "distractor": {
+        "word": "过",
+        "jyutping": "gwo3"
+      },
+      "tested": true
+    },
+    {
+      "id": "P24",
+      "family": "E",
+      "target": {
+        "word": "声",
+        "jyutping": "sing1"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "文白同字双读"
+    },
+    {
+      "id": "P25",
+      "family": "E",
+      "target": {
+        "word": "名/明",
+        "jyutping": "meng2"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "文白同字双读 以文读 ming4 为准"
+    },
+    {
+      "id": "P26",
+      "family": "E",
+      "target": {
+        "word": "平",
+        "jyutping": "ping4"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "ping4 文 / peng4 白"
+    },
+    {
+      "id": "P27",
+      "family": "E",
+      "target": {
+        "word": "兵",
+        "jyutping": "bing1"
+      },
+      "distractor": {
+        "word": "病",
+        "jyutping": "bing6"
+      },
+      "tested": true
+    },
+    {
+      "id": "P28",
+      "family": "F",
+      "target": {
+        "word": "诗/时/试/是",
+        "jyutping": "si1"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "四连调阶梯"
+    },
+    {
+      "id": "P29",
+      "family": "G",
+      "target": {
+        "word": "我",
+        "jyutping": "ngo5"
+      },
+      "distractor": {
+        "word": "柯",
+        "jyutping": "o1"
+      },
+      "tested": true
+    },
+    {
+      "id": "P30",
+      "family": "G",
+      "target": {
+        "word": "牙",
+        "jyutping": "ngaa4"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "牙 ngaa4 / 亚 aa3（ng 有无）"
+    },
+    {
+      "id": "P31",
+      "family": "G",
+      "target": {
+        "word": "牛",
+        "jyutping": "ngau4"
+      },
+      "distractor": {
+        "word": "欧",
+        "jyutping": "au1"
+      },
+      "tested": true
+    },
+    {
+      "id": "P32",
+      "family": "H",
+      "target": {
+        "word": "书",
+        "jyutping": "syu1"
+      },
+      "distractor": {
+        "word": "苏",
+        "jyutping": "sou1"
+      },
+      "tested": true
+    },
+    {
+      "id": "P33",
+      "family": "H",
+      "target": {
+        "word": "鱼",
+        "jyutping": "jyu4"
+      },
+      "distractor": {
+        "word": "移",
+        "jyutping": "ji4"
+      },
+      "tested": true
+    },
+    {
+      "id": "P34",
+      "family": "H",
+      "target": {
+        "word": "语/雨",
+        "jyutping": "jyu5"
+      },
+      "distractor": null,
+      "tested": true,
+      "note": "同音"
+    }
+  ],
+  "chars": [
+    {
+      "family": "A",
+      "word": "完",
+      "mandarin": "wán",
+      "jyutping": "jyun4",
+      "drill": "完 jyun4 / 温 wan1"
+    },
+    {
+      "family": "A",
+      "word": "元/圆/员/源",
+      "mandarin": "yuán",
+      "jyutping": "jyun4",
+      "drill": "同上"
+    },
+    {
+      "family": "A",
+      "word": "远",
+      "mandarin": "yuǎn",
+      "jyutping": "jyun5",
+      "drill": "远 jyun5 / 稳 wan2"
+    },
+    {
+      "family": "A",
+      "word": "院",
+      "mandarin": "yuàn",
+      "jyutping": "jyun6",
+      "drill": "院 jyun6 / 愿 jyun6 同音"
+    },
+    {
+      "family": "A",
+      "word": "月",
+      "mandarin": "yuè",
+      "jyutping": "jyut6",
+      "drill": "月 jyut6 / 热 jit6"
+    },
+    {
+      "family": "A",
+      "word": "软",
+      "mandarin": "ruǎn",
+      "jyutping": "jyun5",
+      "drill": "—"
+    },
+    {
+      "family": "A",
+      "word": "拳/权",
+      "mandarin": "quán",
+      "jyutping": "kyun4",
+      "drill": "拳 kyun4 / 群 kwan4（ü vs u）"
+    },
+    {
+      "family": "A",
+      "word": "劝",
+      "mandarin": "quàn",
+      "jyutping": "hyun3",
+      "drill": "—"
+    },
+    {
+      "family": "B",
+      "word": "完成/成功",
+      "mandarin": "chéng",
+      "jyutping": "sing4",
+      "drill": "成 sing4 / 星 sing1（纯调）"
+    },
+    {
+      "family": "B",
+      "word": "城/承",
+      "mandarin": "chéng",
+      "jyutping": "sing4",
+      "drill": "—"
+    },
+    {
+      "family": "B",
+      "word": "盛",
+      "mandarin": "shèng/chéng",
+      "jyutping": "sing6",
+      "drill": "盛 sing6 / 成 sing4（异调）"
+    },
+    {
+      "family": "B",
+      "word": "常/尝",
+      "mandarin": "cháng",
+      "jyutping": "soeng4",
+      "drill": "常 soeng4 / 长 coeng4（声母近亲）"
+    },
+    {
+      "family": "B",
+      "word": "商/伤",
+      "mandarin": "shāng",
+      "jyutping": "soeng1",
+      "drill": "商 soeng1 / 相 soeng1 同音"
+    },
+    {
+      "family": "B",
+      "word": "上",
+      "mandarin": "shàng",
+      "jyutping": "soeng5/6",
+      "drill": "上 soeng6 / 尚 soeng6 同音"
+    },
+    {
+      "family": "C",
+      "word": "三",
+      "mandarin": "sān",
+      "jyutping": "saam1",
+      "drill": "三 saam1 / 山 saan1"
+    },
+    {
+      "family": "C",
+      "word": "心/深",
+      "mandarin": "xīn/shēn",
+      "jyutping": "sam1",
+      "drill": "心 sam1 / 身 san1"
+    },
+    {
+      "family": "C",
+      "word": "金/今",
+      "mandarin": "jīn",
+      "jyutping": "gam1",
+      "drill": "金 gam1 / 间 gaan1"
+    },
+    {
+      "family": "C",
+      "word": "音",
+      "mandarin": "yīn",
+      "jyutping": "jam1",
+      "drill": "音 jam1 / 因 jan1"
+    },
+    {
+      "family": "C",
+      "word": "琴",
+      "mandarin": "qín",
+      "jyutping": "kam4",
+      "drill": "—"
+    },
+    {
+      "family": "C",
+      "word": "林/南/男",
+      "mandarin": "lín/nán/nán",
+      "jyutping": "lam4/naam4/naam4",
+      "drill": "男 naam4 / 难 naan4"
+    },
+    {
+      "family": "D",
+      "word": "十",
+      "mandarin": "shí",
+      "jyutping": "sap6",
+      "drill": "十 sap6 / 蛇 se4"
+    },
+    {
+      "family": "D",
+      "word": "食",
+      "mandarin": "shí",
+      "jyutping": "sik6",
+      "drill": "食 sik6 / 蛇 se4"
+    },
+    {
+      "family": "D",
+      "word": "一/日",
+      "mandarin": "yī/rì",
+      "jyutping": "jat1/jat6",
+      "drill": "一 jat1 / 烟 jin1"
+    },
+    {
+      "family": "D",
+      "word": "七/出",
+      "mandarin": "qī/chū",
+      "jyutping": "cat1/ceot1",
+      "drill": "—"
+    },
+    {
+      "family": "D",
+      "word": "八/百",
+      "mandarin": "bā/bǎi",
+      "jyutping": "baat3/baak3",
+      "drill": "八 baat3 / 巴 baa1"
+    },
+    {
+      "family": "D",
+      "word": "白/黑",
+      "mandarin": "bái/hēi",
+      "jyutping": "baak6/hak1",
+      "drill": "白 baak6 / 排 paai4"
+    },
+    {
+      "family": "D",
+      "word": "六",
+      "mandarin": "liù",
+      "jyutping": "luk6",
+      "drill": "六 luk6 / 路 lou6"
+    },
+    {
+      "family": "D",
+      "word": "国",
+      "mandarin": "guó",
+      "jyutping": "gwok3",
+      "drill": "国 gwok3 / 过 gwo3"
+    },
+    {
+      "family": "D",
+      "word": "得",
+      "mandarin": "dé",
+      "jyutping": "dak1",
+      "drill": "—"
+    },
+    {
+      "family": "D",
+      "word": "石",
+      "mandarin": "shí",
+      "jyutping": "sek6",
+      "drill": "—"
+    },
+    {
+      "family": "E",
+      "word": "声",
+      "mandarin": "shēng",
+      "jyutping": "sing1(文)/seng1(白)",
+      "drill": "文白同字双读"
+    },
+    {
+      "family": "E",
+      "word": "名/明",
+      "mandarin": "míng",
+      "jyutping": "meng2(白)/ming4(文)",
+      "drill": "文白同字双读，以文读 ming4 为准"
+    },
+    {
+      "family": "E",
+      "word": "平",
+      "mandarin": "píng",
+      "jyutping": "ping4/peng4",
+      "drill": "ping4 文 / peng4 白"
+    },
+    {
+      "family": "E",
+      "word": "兵/冰",
+      "mandarin": "bīng",
+      "jyutping": "bing1",
+      "drill": "兵 bing1 / 病 bing6"
+    },
+    {
+      "family": "F",
+      "word": "诗/时/试/是",
+      "mandarin": "同音或近音",
+      "jyutping": "si1/si4/si3/si6",
+      "drill": "四连调阶梯"
+    },
+    {
+      "family": "F",
+      "word": "衣/移/意",
+      "mandarin": "yī/yí/yì",
+      "jyutping": "ji1/ji4/ji3",
+      "drill": "—"
+    },
+    {
+      "family": "F",
+      "word": "夫/扶/富",
+      "mandarin": "同音近音",
+      "jyutping": "fu1/fu4/fu3",
+      "drill": "—"
+    },
+    {
+      "family": "G",
+      "word": "我",
+      "mandarin": "wǒ",
+      "jyutping": "ngo5",
+      "drill": "我 ngo5 / 柯 o1"
+    },
+    {
+      "family": "G",
+      "word": "牙",
+      "mandarin": "yá",
+      "jyutping": "ngaa4",
+      "drill": "牙 ngaa4 / 亚 aa3（ng 有无）"
+    },
+    {
+      "family": "G",
+      "word": "危",
+      "mandarin": "wēi",
+      "jyutping": "ngai4",
+      "drill": "—"
+    },
+    {
+      "family": "G",
+      "word": "硬",
+      "mandarin": "yìng",
+      "jyutping": "ngaang6",
+      "drill": "—"
+    },
+    {
+      "family": "G",
+      "word": "额/岸",
+      "mandarin": "é/àn",
+      "jyutping": "ngaak6/ngon6",
+      "drill": "—"
+    },
+    {
+      "family": "G",
+      "word": "牛",
+      "mandarin": "niú",
+      "jyutping": "ngau4",
+      "drill": "牛 ngau4 / 欧 au1"
+    },
+    {
+      "family": "H",
+      "word": "书/珠",
+      "mandarin": "shū/zhū",
+      "jyutping": "syu1/zyu1",
+      "drill": "书 syu1 / 苏 sou1"
+    },
+    {
+      "family": "H",
+      "word": "鱼/渔",
+      "mandarin": "yú",
+      "jyutping": "jyu4",
+      "drill": "鱼 jyu4 / 移 ji4"
+    },
+    {
+      "family": "H",
+      "word": "语/雨",
+      "mandarin": "yǔ",
+      "jyutping": "jyu5/jyu5",
+      "drill": "同音"
+    },
+    {
+      "family": "H",
+      "word": "遇/如",
+      "mandarin": "yù/rú",
+      "jyutping": "jyu6/jyu4",
+      "drill": "—"
+    },
+    {
+      "family": "H",
+      "word": "处/除",
+      "mandarin": "chù/chú",
+      "jyutping": "cyu3/cyu4",
+      "drill": "—"
+    }
+  ]
+}

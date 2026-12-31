@@ -1,0 +1,210 @@
+{
+ "metrics": {
+  "label": "gen1_v3_output",
+  "split": "train",
+  "n": 80,
+  "correct": 52,
+  "acc": 0.65,
+  "parse_errors": 12,
+  "duplicate_recall": 0.48,
+  "duplicate_precision": 0.8
+ },
+ "errors": [
+  {
+   "a": "References/Humanities/希波战争：自由与帝国的悖论.md",
+   "b": "References/Humanities/雅典帝国提洛同盟的霸权逻辑.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代.md",
+   "b": "References/Humanities/历史/阿拔斯王朝翻译运动的制度保障.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Technology/Agent/Agent人类偏好学习.md",
+   "b": "References/Technology/Agent/人类反馈收集设计.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的智慧宫.md",
+   "b": "References/Humanities/阿拉伯帝国黄金时代的知识传播.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的科学繁荣与衰落.md",
+   "b": "References/Humanities/历史/阿拔斯王朝翻译运动的制度保障.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Business/Airbnb 的双边市场.md",
+   "b": "References/Business/Airbnb 的网络效应.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/历史/法国大革命的激进螺旋.md",
+   "b": "References/Humanities/社会学/法国大革命激进化的制度逻辑.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/1453年君士坦丁堡陷落的多维分析.md",
+   "b": "References/Humanities/历史/君士坦丁堡陷落与中世纪的终结.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/西班牙帝国的黄金陷阱.md",
+   "b": "References/Humanities/西班牙无敌舰队衰落的金融根源.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Science/密码学基础.md",
+   "b": "References/Technology/密码学与信息安全.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/古罗马的保民官制度.md",
+   "b": "References/Humanities/历史/罗马共和国的危机与独裁倾向.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/社会学/雅典提洛同盟的帝国化.md",
+   "b": "References/Humanities/雅典帝国内部的财政困境.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/历史/罗马共和国晚期的政治暴力升级.md",
+   "b": "References/Humanities/社会学/罗马共和国向帝国的转型.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的智慧宫.md",
+   "b": "References/Humanities/阿拉伯帝国的科学翻译运动.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/社会学/法国大革命中的恐怖统治逻辑.md",
+   "b": "References/Humanities/社会学/法国大革命激进化的制度逻辑.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/马穆鲁克王朝的军事制度创新.md",
+   "b": "References/Humanities/马穆鲁克王朝的制度僵化.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/1929大萧条的全球传导机制.md",
+   "b": "References/Humanities/社会学/1929大萧条的制度根源.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/十字军东征的宗教狂热与经济动机.md",
+   "b": "References/Humanities/十字军东征的意外后果.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-0829-going-to-the-post-office.md",
+   "b": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-626-at-the-post-office.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/宋朝商业革命与制度约束.md",
+   "b": "References/Humanities/社会学/宋朝的商业革命与制度困境.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/历史/安史之乱：唐朝由盛转衰的制度拐点.md",
+   "b": "References/Humanities/唐朝安史之乱的系统性原因.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/帖木儿的军事创新与帝国幻梦.md",
+   "b": "References/Humanities/帖木儿帝国的闪电征服与短命遗产.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/帖木儿帝国的军事创新与短命原因.md",
+   "b": "References/Humanities/帖木儿帝国的闪电征服与短命遗产.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Business/西班牙帝国从黄金到衰退的悖论.md",
+   "b": "References/Humanities/西班牙无敌舰队衰落的金融根源.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/西班牙帝国的黄金陷阱.md",
+   "b": "References/Humanities/西班牙金币潮汐与大西洋贸易.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Business/网络效应与平台经济.md",
+   "b": "References/Business/网络效应与梅特卡夫定律——平台经济的价值增长逻辑.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Human/焦虑障碍—威胁与回避.md",
+   "b": "References/Human/焦虑障碍—广泛与CBT.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/政治经济/伊斯兰黄金时代的知识传播.md",
+   "b": "References/Humanities/阿拉伯百年翻译运动的兴衰.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  }
+ ]
+}

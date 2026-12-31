@@ -1,0 +1,238 @@
+{
+ "objective": {
+  "coverage": 0.929,
+  "discrimination": 1.0,
+  "mean_distractor_dist": 0.409,
+  "repetition_rate": 3.067,
+  "covered_pairs": 32
+ },
+ "per_quiz": [
+  {
+   "seed": 20260713,
+   "genes": {
+    "quiz_len": 12,
+    "new_ratio": 0.46,
+    "distractor_mix": [
+     0.348,
+     0.455,
+     0.197
+    ],
+    "family_scope": 2,
+    "option_count": 3,
+    "spaced_interval": 2
+   },
+   "judge_ok": true,
+   "error_rate": 0.27,
+   "score": {
+    "total": 90.2,
+    "error_band_pts": 40.0,
+    "coverage_pts": 27.9,
+    "discrimination_pts": 30.0,
+    "repetition_pts": -7.7
+   }
+  },
+  {
+   "seed": 20260714,
+   "genes": {
+    "quiz_len": 8,
+    "new_ratio": 0.88,
+    "distractor_mix": [
+     0.452,
+     0.232,
+     0.317
+    ],
+    "family_scope": 4,
+    "option_count": 2,
+    "spaced_interval": 1
+   },
+   "judge_ok": true,
+   "error_rate": 0.25,
+   "score": {
+    "total": 90.2,
+    "error_band_pts": 40.0,
+    "coverage_pts": 27.9,
+    "discrimination_pts": 30.0,
+    "repetition_pts": -7.7
+   }
+  },
+  {
+   "seed": 20260715,
+   "genes": {
+    "quiz_len": 8,
+    "new_ratio": 0.44,
+    "distractor_mix": [
+     0.641,
+     0.235,
+     0.124
+    ],
+    "family_scope": 3,
+    "option_count": 2,
+    "spaced_interval": 2
+   },
+   "judge_ok": true,
+   "error_rate": 0.28,
+   "score": {
+    "total": 90.2,
+    "error_band_pts": 40.0,
+    "coverage_pts": 27.9,
+    "discrimination_pts": 30.0,
+    "repetition_pts": -7.7
+   }
+  },
+  {
+   "seed": 20260716,
+   "genes": {
+    "quiz_len": 12,
+    "new_ratio": 0.39,
+    "distractor_mix": [
+     0.452,
+     0.292,
+     0.256
+    ],
+    "family_scope": 3,
+    "option_count": 3,
+    "spaced_interval": 2
+   },
+   "judge_ok": true,
+   "error_rate": 0.28,
+   "score": {
+    "total": 90.2,
+    "error_band_pts": 40.0,
+    "coverage_pts": 27.9,
+    "discrimination_pts": 30.0,
+    "repetition_pts": -7.7
+   }
+  },
+  {
+   "seed": 20260717,
+   "genes": {
+    "quiz_len": 12,
+    "new_ratio": 0.47,
+    "distractor_mix": [
+     0.549,
+     0.326,
+     0.125
+    ],
+    "family_scope": 4,
+    "option_count": 3,
+    "spaced_interval": 3
+   },
+   "judge_ok": true,
+   "error_rate": 0.3,
+   "score": {
+    "total": 90.2,
+    "error_band_pts": 40.0,
+    "coverage_pts": 27.9,
+    "discrimination_pts": 30.0,
+    "repetition_pts": -7.7
+   }
+  },
+  {
+   "seed": 20260718,
+   "genes": {
+    "quiz_len": 12,
+    "new_ratio": 0.34,
+    "distractor_mix": [
+     0.354,
+     0.345,
+     0.301
+    ],
+    "family_scope": 3,
+    "option_count": 2,
+    "spaced_interval": 1
+   },
+   "judge_ok": true,
+   "error_rate": 0.33,
+   "score": {
+    "total": 90.2,
+    "error_band_pts": 40.0,
+    "coverage_pts": 27.9,
+    "discrimination_pts": 30.0,
+    "repetition_pts": -7.7
+   }
+  }
+ ],
+ "gen_avg": 90.2,
+ "genes": [
+  {
+   "quiz_len": 12,
+   "new_ratio": 0.46,
+   "distractor_mix": [
+    0.348,
+    0.455,
+    0.197
+   ],
+   "family_scope": 2,
+   "option_count": 3,
+   "spaced_interval": 2
+  },
+  {
+   "quiz_len": 8,
+   "new_ratio": 0.88,
+   "distractor_mix": [
+    0.452,
+    0.232,
+    0.317
+   ],
+   "family_scope": 4,
+   "option_count": 2,
+   "spaced_interval": 1
+  },
+  {
+   "quiz_len": 8,
+   "new_ratio": 0.44,
+   "distractor_mix": [
+    0.641,
+    0.235,
+    0.124
+   ],
+   "family_scope": 3,
+   "option_count": 2,
+   "spaced_interval": 2
+  },
+  {
+   "quiz_len": 12,
+   "new_ratio": 0.39,
+   "distractor_mix": [
+    0.452,
+    0.292,
+    0.256
+   ],
+   "family_scope": 3,
+   "option_count": 3,
+   "spaced_interval": 2
+  },
+  {
+   "quiz_len": 12,
+   "new_ratio": 0.47,
+   "distractor_mix": [
+    0.549,
+    0.326,
+    0.125
+   ],
+   "family_scope": 4,
+   "option_count": 3,
+   "spaced_interval": 3
+  },
+  {
+   "quiz_len": 12,
+   "new_ratio": 0.34,
+   "distractor_mix": [
+    0.354,
+    0.345,
+    0.301
+   ],
+   "family_scope": 3,
+   "option_count": 2,
+   "spaced_interval": 1
+  }
+ ],
+ "quiz_len_used": [
+  12,
+  8,
+  8,
+  12,
+  12,
+  12
+ ]
+}

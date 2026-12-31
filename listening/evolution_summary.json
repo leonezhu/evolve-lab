@@ -1,0 +1,39 @@
+{
+ "curve": {
+  "gens": [
+   90.2,
+   82.5,
+   88.6
+  ],
+  "best": {
+   "score": 91.8,
+   "genes": {
+    "quiz_len": 16,
+    "new_ratio": 0.88,
+    "distractor_mix": [
+     0.419,
+     0.288,
+     0.294
+    ],
+    "family_scope": 2,
+    "option_count": 3,
+    "spaced_interval": 3
+   },
+   "gen": 2,
+   "seed": 20260816,
+   "error_rate": 0.38
+  }
+ },
+ "best_genes": {
+  "quiz_len": 16,
+  "new_ratio": 0.88,
+  "distractor_mix": [
+   0.419,
+   0.288,
+   0.294
+  ],
+  "family_scope": 2,
+  "option_count": 3,
+  "spaced_interval": 3
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "metrics": {
+  "label": "final_best_g3b_test",
+  "split": "test",
+  "n": 50,
+  "correct": 41,
+  "acc": 0.82,
+  "parse_errors": 3,
+  "duplicate_recall": 0.75,
+  "duplicate_precision": 0.857
+ },
+ "errors": [
+  {
+   "a": "References/Humanities/历史/阿兹特克帝国的崩溃.md",
+   "b": "References/Humanities/阿兹特克帝国的贡赋体系崩溃.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Language Learning/外企工作英语实战手册.md",
+   "b": "References/Language Learning/职场英语.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Business/大英帝国的金本位霸权.md",
+   "b": "References/Humanities/社会学/大英帝国的金本位制度.md",
+   "shared": 6,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/政治经济/伊斯兰黄金时代的知识传播.md",
+   "b": "References/Humanities/阿拉伯文明的黄金时代.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/郑和下西洋为何中断.md",
+   "b": "References/Humanities/郑和下西洋的财政逻辑.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/伯罗奔尼撒战争中的雅典海军霸权.md",
+   "b": "References/Humanities/希波战争：自由与帝国的悖论.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Business/治理.md",
+   "b": "References/Humanities/产权理论.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Technology/尾延迟—p99与扇出.md",
+   "b": "References/Technology/超时预算—层级与传递.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/历史/汉尼拔战略决策的博弈分析.md",
+   "b": "References/Humanities/历史/汉尼拔的战略赌注与罗马的制度韧性.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "objective": {
+  "coverage": 0.971,
+  "discrimination": 1.0,
+  "mean_distractor_dist": 0.395,
+  "repetition_rate": 3.133,
+  "covered_pairs": 34
+ },
+ "per_quiz": [
+  {
+   "seed": 20260913,
+   "genes": {
+    "quiz_len": 16,
+    "new_ratio": 0.88,
+    "distractor_mix": [
+     0.419,
+     0.288,
+     0.294
+    ],
+    "family_scope": 2,
+    "option_count": 3,
+    "spaced_interval": 3
+   },
+   "judge_ok": false,
+   "error_rate": 0.3,
+   "score": {
+    "total": 91.3,
+    "error_band_pts": 40.0,
+    "coverage_pts": 29.1,
+    "discrimination_pts": 30.0,
+    "repetition_pts": -7.8
+   }
+  },
+  {
+   "seed": 20260914,
+   "genes": {
+    "quiz_len": 8,
+    "new_ratio": 0.46,
+    "distractor_mix": [
+     0.499,
+     0.151,
+     0.35
+    ],
+    "family_scope": 1,
+    "option_count": 3,
+    "spaced_interval": 1
+   },
+   "judge_ok": true,
+   "error_rate": 0.31,
+   "score": {
+    "total": 91.3,
+    "error_band_pts": 40.0,
+    "coverage_pts": 29.1,
+    "discrimination_pts": 30.0,
+    "repetition_pts": -7.8
+   }
+  },
+  {
+   "seed": 20260915,
+   "genes": {
+    "quiz_len": 8,
+    "new_ratio": 0.46,
+    "distractor_mix": [
+     0.499,
+     0.151,
+     0.35
+    ],
+    "family_scope": 3,
+    "option_count": 4,
+    "spaced_interval": 1
+   },
+   "judge_ok": true,
+   "error_rate": 0.28,
+   "score": {
+    "total": 91.3,
+    "error_band_pts": 40.0,
+    "coverage_pts": 29.1,
+    "discrimination_pts": 30.0,
+    "repetition_pts": -7.8
+   }
+  },
+  {
+   "seed": 20260916,
+   "genes": {
+    "quiz_len": 12,
+    "new_ratio": 0.46,
+    "distractor_mix": [
+     0.419,
+     0.288,
+     0.294
+    ],
+    "family_scope": 3,
+    "option_count": 3,
+    "spaced_interval": 2
+   },
+   "judge_ok": false,
+   "error_rate": 0.3,
+   "score": {
+    "total": 91.3,
+    "error_band_pts": 40.0,
+    "coverage_pts": 29.1,
+    "discrimination_pts": 30.0,
+    "repetition_pts": -7.8
+   }
+  },
+  {
+   "seed": 20260917,
+   "genes": {
+    "quiz_len": 8,
+    "new_ratio": 0.88,
+    "distractor_mix": [
+     0.419,
+     0.288,
+     0.294
+    ],
+    "family_scope": 4,
+    "option_count": 2,
+    "spaced_interval": 3
+   },
+   "judge_ok": true,
+   "error_rate": 0.38,
+   "score": {
+    "total": 91.3,
+    "error_band_pts": 40.0,
+    "coverage_pts": 29.1,
+    "discrimination_pts": 30.0,
+    "repetition_pts": -7.8
+   }
+  },
+  {
+   "seed": 20260918,
+   "genes": {
+    "quiz_len": 16,
+    "new_ratio": 0.88,
+    "distractor_mix": [
+     0.431,
+     0.267,
+     0.302
+    ],
+    "family_scope": 3,
+    "option_count": 3,
+    "spaced_interval": 2
+   },
+   "judge_ok": true,
+   "error_rate": 0.19,
+   "score": {
+    "total": 75.3,
+    "error_band_pts": 24.0,
+    "coverage_pts": 29.1,
+    "discrimination_pts": 30.0,
+    "repetition_pts": -7.8
+   }
+  }
+ ],
+ "gen_avg": 88.6,
+ "genes": [
+  {
+   "quiz_len": 16,
+   "new_ratio": 0.88,
+   "distractor_mix": [
+    0.419,
+    0.288,
+    0.294
+   ],
+   "family_scope": 2,
+   "option_count": 3,
+   "spaced_interval": 3
+  },
+  {
+   "quiz_len": 8,
+   "new_ratio": 0.46,
+   "distractor_mix": [
+    0.499,
+    0.151,
+    0.35
+   ],
+   "family_scope": 1,
+   "option_count": 3,
+   "spaced_interval": 1
+  },
+  {
+   "quiz_len": 8,
+   "new_ratio": 0.46,
+   "distractor_mix": [
+    0.499,
+    0.151,
+    0.35
+   ],
+   "family_scope": 3,
+   "option_count": 4,
+   "spaced_interval": 1
+  },
+  {
+   "quiz_len": 12,
+   "new_ratio": 0.46,
+   "distractor_mix": [
+    0.419,
+    0.288,
+    0.294
+   ],
+   "family_scope": 3,
+   "option_count": 3,
+   "spaced_interval": 2
+  },
+  {
+   "quiz_len": 8,
+   "new_ratio": 0.88,
+   "distractor_mix": [
+    0.419,
+    0.288,
+    0.294
+   ],
+   "family_scope": 4,
+   "option_count": 2,
+   "spaced_interval": 3
+  },
+  {
+   "quiz_len": 16,
+   "new_ratio": 0.88,
+   "distractor_mix": [
+    0.431,
+    0.267,
+    0.302
+   ],
+   "family_scope": 3,
+   "option_count": 3,
+   "spaced_interval": 2
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "metrics": {
+  "label": "gen2_g2b_criteria_strict_out",
+  "split": "train",
+  "n": 80,
+  "correct": 55,
+  "acc": 0.6875,
+  "parse_errors": 7,
+  "duplicate_recall": 0.692,
+  "duplicate_precision": 0.643
+ },
+ "errors": [
+  {
+   "a": "References/Technology/Agent/Agent人类偏好学习.md",
+   "b": "References/Technology/Agent/人类反馈收集设计.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/冠—冠梁与等级.md",
+   "b": "References/Humanities/履—单底与礼制.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的智慧宫.md",
+   "b": "References/Humanities/阿拉伯帝国黄金时代的知识传播.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Business/Airbnb 的双边市场.md",
+   "b": "References/Business/Airbnb 的网络效应.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/西班牙帝国的黄金陷阱.md",
+   "b": "References/Humanities/西班牙无敌舰队衰落的金融根源.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": null
+  },
+  {
+   "a": "References/Science/密码学基础.md",
+   "b": "References/Technology/密码学与信息安全.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Business/商业分析/Palantir 的政府AI合同.md",
+   "b": "References/Business/商业分析/Palantir 的政府数据.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/社会学/法国大革命的制度崩溃逻辑.md",
+   "b": "References/Humanities/社会学/法国旧制度的路径依赖.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/蒙古西征与欧亚秩序重组.md",
+   "b": "References/Humanities/蒙古驿站系统的信息传递.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Technology/2026-10-06-检索准确率差一倍-瓶颈在召回不在排序.md",
+   "b": "References/Technology/2026-10-07-同样一份记忆准确率差45个点差距在检索策略不在索引.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的智慧宫.md",
+   "b": "References/Humanities/阿拉伯帝国的科学翻译运动.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Technology/2026-10-02-两个框架被合并成一个是品类收敛的证据.md",
+   "b": "References/Technology/Microsoft Agent Framework 1.0 GA.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/历史/马穆鲁克王朝的军事制度创新.md",
+   "b": "References/Humanities/马穆鲁克王朝的制度僵化.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/1929大萧条的全球传导机制.md",
+   "b": "References/Humanities/社会学/1929大萧条的制度根源.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-0829-going-to-the-post-office.md",
+   "b": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-626-at-the-post-office.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/古希腊城邦的民主实验与局限.md",
+   "b": "References/Humanities/雅典民主制的直接参与模式.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/宋朝商业革命与制度约束.md",
+   "b": "References/Humanities/社会学/宋朝的商业革命与制度困境.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/宋朝商业革命与制度约束.md",
+   "b": "References/Humanities/宋朝的经济革命与军事困境.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/古希腊城邦的民主实验与局限.md",
+   "b": "References/Humanities/社会学/雅典民主制度的内在矛盾.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/历史/帖木儿帝国的军事创新与短命原因.md",
+   "b": "References/Humanities/帖木儿帝国的闪电征服与短命遗产.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Business/网络效应与平台经济.md",
+   "b": "References/Business/网络效应与梅特卡夫定律——平台经济的价值增长逻辑.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Technology/2026-10-01-基准的出现是领域成熟的迟到信号.md",
+   "b": "References/Technology/2026-10-03-榜单二三名的差距比冠亚军小七倍说明赛道还没分化.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Human/焦虑障碍—威胁与回避.md",
+   "b": "References/Human/焦虑障碍—广泛与CBT.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/政治经济/伊斯兰黄金时代的知识传播.md",
+   "b": "References/Humanities/阿拉伯百年翻译运动的兴衰.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的科学繁荣与衰落.md",
+   "b": "References/Humanities/阿拉伯帝国黄金时代的知识传播.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  }
+ ]
+}

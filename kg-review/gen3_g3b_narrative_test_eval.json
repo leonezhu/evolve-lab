@@ -1,0 +1,154 @@
+{
+ "metrics": {
+  "label": "gen3_g3b_narrative_test",
+  "split": "train",
+  "n": 80,
+  "correct": 60,
+  "acc": 0.75,
+  "parse_errors": 6,
+  "duplicate_recall": 0.692,
+  "duplicate_precision": 0.75
+ },
+ "errors": [
+  {
+   "a": "References/Science/伊辛模型—相变的极简模型.md",
+   "b": "References/Science/重整化群—为什么微观细节不重要.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/伊斯兰黄金时代的科学繁荣与衰落.md",
+   "b": "References/Humanities/历史/阿拔斯王朝翻译运动的制度保障.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Business/Airbnb 的双边市场.md",
+   "b": "References/Business/Airbnb 的网络效应.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/历史/1453年君士坦丁堡陷落的多维分析.md",
+   "b": "References/Humanities/历史/君士坦丁堡陷落与中世纪的终结.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/西班牙帝国的黄金陷阱.md",
+   "b": "References/Humanities/西班牙无敌舰队衰落的金融根源.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Science/密码学基础.md",
+   "b": "References/Technology/密码学与信息安全.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Business/商业分析/Palantir 的政府AI合同.md",
+   "b": "References/Business/商业分析/Palantir 的政府数据.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/汉尼拔翻越阿尔卑斯山的战略赌注.md",
+   "b": "References/Humanities/汉尼拔远征的战略误判.md",
+   "shared": 7,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Business/罗马共和国向帝国转型的制度代价.md",
+   "b": "References/Humanities/社会学/罗马共和国晚期军事改革.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Business/信息不对称与市场效率.md",
+   "b": "References/Business/分离均衡.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/历史/马穆鲁克王朝的军事制度创新.md",
+   "b": "References/Humanities/马穆鲁克王朝的制度僵化.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/1929大萧条的全球传导机制.md",
+   "b": "References/Humanities/社会学/1929大萧条的制度根源.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-0829-going-to-the-post-office.md",
+   "b": "References/Language Learning/每日英语/口语场景/每日英语-口语场景-626-at-the-post-office.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/宋朝商业革命与制度约束.md",
+   "b": "References/Humanities/社会学/宋朝的商业革命与制度困境.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/历史/帖木儿的军事创新与帝国幻梦.md",
+   "b": "References/Humanities/帖木儿帝国的闪电征服与短命遗产.md",
+   "shared": 5,
+   "label": "duplicate",
+   "pred": null
+  },
+  {
+   "a": "References/Humanities/历史/帖木儿帝国的军事创新与短命原因.md",
+   "b": "References/Humanities/帖木儿帝国的闪电征服与短命遗产.md",
+   "shared": 5,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Humanities/西班牙帝国的黄金陷阱.md",
+   "b": "References/Humanities/西班牙金币潮汐与大西洋贸易.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Business/网络效应与平台经济.md",
+   "b": "References/Business/网络效应与梅特卡夫定律——平台经济的价值增长逻辑.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  },
+  {
+   "a": "References/Human/焦虑障碍—威胁与回避.md",
+   "b": "References/Human/焦虑障碍—广泛与CBT.md",
+   "shared": 4,
+   "label": "duplicate",
+   "pred": "complement"
+  },
+  {
+   "a": "References/Humanities/历史/法国绝对君主制的制度僵化.md",
+   "b": "References/Humanities/社会学/法国大革命的制度崩溃逻辑.md",
+   "shared": 4,
+   "label": "complement",
+   "pred": "duplicate"
+  }
+ ]
+}
