@@ -4,14 +4,14 @@
 铁律：变异只能重组/压缩/重排原答案真实细节，每个 mutation prompt 附原文全文作事实锚点；
 评委 prompt 匿名化，不透露哪个是 seed。预算硬顶 120 次 API 调用（含重试）。
 """
-import os, sys, json, re, time, random, fcntl
+import os, sys, json, re, time, random, fcntl, hashlib
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import urllib.request, urllib.error
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 API_URL = "https://open.bigmodel.cn/api/coding/paas/v4/chat/completions"
 MODEL = "glm-4.6"
-MAX_CALLS = 120
+MAX_CALLS = 300  # 第二轮放宽：120(已用) + 180(本轮)
 WORKERS = 3
 BUDGET_PATH = os.path.join(BASE, "budget.json")
 STATE_PATH = os.path.join(BASE, "state.json")
@@ -35,6 +35,23 @@ overlap 的账：防边界语义截断的保险；成本=存储膨胀+同一内�
 验收不是拍数字：chunk 分布要有监控（p50/p90/max + 按文件类型分层），拿分布说话而不是「我设了 512」。
 实际到我自己的库：我不拍 chunk size，先看分布。向量层实测：6,390 篇文档 p50=3 块、p90=6、max=165——那个 165 是 AI 编码词典，固定 512 切分把词条拦腰斩断，这就是结构感知的活反例。按顶层目录分层更明显：Templates 平均 1.02 块/篇（一篇一块天然够），Clippings 平均 13.16 块（长文必须细切）——同一组固定参数对不同结构文件天然错配 9 倍以上，所以我的结论是按文件类型路由切分策略而不是全局一个数。overlap 我只对细切类开，因为 Templates 类一篇一块没有邻居可言。代价侧我有现成教训：向量层 11-02 后冻结，13,439 篇零向量，此时任何 chunk 参数变更的成本=全量重切+重嵌，所以我改参数前会先算积压账——分块策略不是一次性选型，是带迁移成本的持续决策。""",
     },
+    "P01": {
+        "question": "介绍一个你主导的开源项目：为什么做它、你具体做了什么、遇到过什么难点、最后结果如何？",
+        "seed": """情境：Agent Skills（给 coding agent 用的技能包）生态现在很散——技能散落在各个 GitHub 仓库里，装到不同 agent（Copilot、Claude、Cursor 等）的姿势每个都不一样，手动下载、找安装路径、更新时还要自己 diff，全是重复劳动。
+任务：我主导做了一个 VSCode 插件 SkillBox 来收编这件事——统一管理来自订阅源的 Agent Skills。
+行动：核心设计是「订阅源→集中仓库→一键安装」三层。用户在侧边栏面板点加号，填一个 GitHub URL 或本地路径就能添加订阅源；展开源可以浏览里面有哪些技能，右键安装；同步、打开、移除源也都是右键操作。所有技能先同步到本机集中仓库（默认 ~/.skillbox），再从仓库装到目标 agent——装给 Copilot 还是 Claude 还是 Cursor，是在设置里选的 Default Agent，安装逻辑跟目标 agent 解耦。更新这块我做了一个 View Changes（更新 diff）：技能上游有新版本时可以先看改动再决定更不更新，不盲升。安装/更新/卸载/打开技能文件全部走命令面板和右键菜单。
+结果：插件发布到 VSCode 扩展市场，安装量 200+，版本迭代到 0.1.22，仓库累计 63 个 commit，是我从设计、开发到发布全流程主导的项目。
+这段经历给我的最大收获：做一个工具不算难，难的是把「异构目标的安装差异」收拢成一个统一抽象——集中仓库就是那个抽象，它让「新增一种目标 agent」变成加一个安装器，而不是改全流程。""",
+    },
+    "P02": {
+        "question": "讲讲你最近做的程序搜索/自动进化实验：怎么设计的、判官是谁、实测结果如何、边界在哪？",
+        "seed": """情境：我不想再「让 AI 或人想一个好答案」，而是让答案自己进化——程序搜索 + 自动判官，人是裁判以外的全部环节都不参与判断。
+行动：我在一个仓库里落了三个平行的进化实验：①面试话术进化舱——seed 答案经过 8 种变异算子生成变体，3 个不同 persona 的评委匿名盲评打分，精英保留进下一代；②KG 审查器进化——让评审规则自己进化，每代变体跑真实评测集打分；③粤语练耳组卷进化——组卷策略进化。三个实验的判官各不相同，但骨架一致：变异/交叉→自动打分→精英保留→下一代。
+另一个实验是量化侧的策略进化舱：随机生成 24 个策略基因，每代变异/交叉出新候选，回测引擎自动打分（夏普减回撤惩罚，无人肉判分），精英保留繁殖下一代。
+实测结果（茅台 600519，2023-01 到 2026-12-31 共 969 个交易日）：一直满仓的参照组年化 0.5%、最大回撤 -34.1%、夏普 0.14；进化 10 代的 winner 年化 2.3%、最大回撤 -4.2%、夏普 0.59。进化出的最优基因是 fast=11, slow=55, stop_dd=3%, cooldown=2——双均线金叉持币加组合回撤 3% 止损加冷却 2 天。注意 11/55 不是经典教科书参数，人类直觉不会选它，是数据说了算。
+回测引擎有三个细节我特意做死：防前视（信号 shift 一位）、分段复利、年化/回撤/夏普统一口径。
+边界我主动交代：单票单段行情，过拟合风险真实存在——winner 是「在茅台这 969 天里活得好」，不是永远好；下一步是多标的、训练/验证分段。参数基因也只是程序搜索的最简形态，完整形态是让模型发明「新的策略形态」本身。这一整套实验让我确信：门槛不在算力，在自动判官——判官不需要人参与判断，飞轮才转得起来。""",
+    },
 }
 
 OPS = {
@@ -46,6 +63,7 @@ OPS = {
     "story": "故事线重组：以一个真实事故/真实数据为叙事线索串起整个答案，像讲一段亲身经历",
     "dense": "高密度分点：改写成清晰的口播分点结构，每点信息密度拉满，便于面试官记笔记",
     "hook": "钩子开场：用原文中最反直觉的一个数字或事实设计开场钩子，制造好奇后再展开",
+    "contrast_yield": "对比+让步+转折：模仿品味判词式表达（如「老三国比新版好看一点点，拍得用心但武打场景不如新的」）——把答案里的关键权衡改写成这种结构：先给明确的对比性结论，再让步承认另一方的长处（「确实用心/确实更好」），随后用「但」转折给出自己的判断和依据。全篇至少有一处这样「对比→让步→转折」的权衡表达，用于展示判断的成熟度，不改变任何事实",
 }
 OP_ORDER = ["compact", "star", "ammo_first", "followup_preempt", "cut_weak", "story", "dense", "hook"]
 
@@ -93,22 +111,35 @@ def budget_left():
     return MAX_CALLS - load_json(BUDGET_PATH, {"used": 0})["used"]
 
 # ---------------- GLM 调用 ----------------
-def call_glm(messages, temperature, tag, max_tokens=4096, max_retries=5):
+CACHE_DIR = os.path.join(BASE, "cache")
+
+def call_glm(messages, temperature, tag, max_tokens=4096, max_retries=10):
     key = os.environ.get("ZHIPU_API_KEY", "")
     if not key:
         raise RuntimeError("ZHIPU_API_KEY 不在环境变量中（需先 source ~/.zshrc）")
+    payload_obj = {"model": MODEL, "messages": messages, "temperature": temperature,
+                   "max_tokens": max_tokens, "thinking": {"type": "disabled"}}
+    # md5 逐条落盘缓存：命中直接返回，不计预算
+    ck = hashlib.md5(json.dumps(payload_obj, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+    cpath = os.path.join(CACHE_DIR, ck + ".json")
+    if os.path.exists(cpath):
+        with open(cpath, encoding="utf-8") as f:
+            return json.load(f)["content"]
     last_err = None
-    backoffs = [8, 20, 40, 60, 90]
+    backoffs=[10, 20, 40, 60, 90, 120, 180, 240, 300, 300]
     for attempt in range(max_retries):
         n = spend(f"{tag}#a{attempt+1}")
-        payload = json.dumps({"model": MODEL, "messages": messages,
-                              "temperature": temperature, "max_tokens": max_tokens}).encode()
+        payload = json.dumps(payload_obj).encode()
         req = urllib.request.Request(API_URL, data=payload, headers={
             "Authorization": f"Bearer {key}", "Content-Type": "application/json"})
         try:
             with urllib.request.urlopen(req, timeout=240) as r:
                 d = json.loads(r.read().decode())
-            return d["choices"][0]["message"]["content"]
+            txt = d["choices"][0]["message"]["content"]
+            os.makedirs(CACHE_DIR, exist_ok=True)
+            with open(cpath, "w", encoding="utf-8") as f:
+                json.dump({"tag": tag, "content": txt}, f, ensure_ascii=False)
+            return txt
         except Exception as e:
             last_err = e
             wait = backoffs[min(attempt, len(backoffs)-1)]
@@ -292,7 +323,8 @@ def stage(qid, gen):
         for pi, p in enumerate(top3):
             for op in dist[pi]:
                 jobs.append({"op": op, "style_base": p["text"], "parent_id": p["id"]})
-        for op in ["hook", "star"]:  # 部分重生成：回到原始锚点防漂移
+        for op in (["hook", "star"] if gen < 4 else ["hook", "contrast_yield"]):
+            # gen>=4 注入新算子 contrast_yield（对比+让步+转折），hook 继续回到原始锚点防漂移
             jobs.append({"op": op, "style_base": q["seed"], "parent_id": "seed"})
         n_have = len([c for c in sq["all"] if c["gen"] == gen and c["kind"] == "variant"])
         if n_have < 8:
@@ -339,7 +371,8 @@ def report():
             seed_avg = ginfo.get("seed_avg") or seed_avg
             lines.append(f"| G{g} | {ginfo['new_best_avg']} | {ginfo['new_mean_avg']} | {ginfo['best_avg']} ({ginfo['best_kind']}) | {seed_avg or '-'} |")
         lines.append("")
-        g3 = sq["gens"]["3"]
+        last_g = sorted(sq["gens"], key=int)[-1]
+        g3 = sq["gens"][last_g]
         best = next(c for c in sq["all"] if c["id"] == g3["best_id"])
         winners[qid] = best
         lines += ["### 分数进化曲线（池内最佳）", "```"]
@@ -386,6 +419,82 @@ def report():
     print("\n".join(lines))
     print(f"\n[report] written -> {REPORT_PATH}", flush=True)
 
+# ---------------- 第二轮报告（追加「第二轮」节） ----------------
+def report_round2():
+    st = load_json(STATE_PATH, {})
+    used = load_json(BUDGET_PATH, {"used": 0})["used"]
+    lines = ["", "---", "", "# 第二轮（G4-G6 续跑 + 新弹药题 P01/P02，预算放宽至 300）", "",
+             f"模型: {MODEL} | 累计 API 调用: {used}/{MAX_CALLS} | 本轮新增：算子 contrast_yield（对比+让步+转折，取自用户品味判词式表达）、新题 P01（SkillBox 项目 STAR）、P02（程序搜索/进化实验 STAR） | 评委 3 persona 匿名盲评不变", ""]
+    # 1. 各代分数曲线
+    lines += ["## 各代分数曲线", ""]
+    for qid in ["A01", "R01", "P01", "P02"]:
+        sq = st.get(qid)
+        if not sq or not sq.get("gens"):
+            continue
+        lines += [f"### {qid}：{QUESTIONS[qid]['question']}", "",
+                  "| 代 | 本代新变异最佳 | 本代新变异均值 | 池内最佳(含精英/seed) | seed 分 |", "|---|---|---|---|---|"]
+        seed_avg = None
+        for g in sorted(sq["gens"], key=int):
+            gi = sq["gens"][g]
+            seed_avg = gi.get("seed_avg") or seed_avg
+            lines.append(f"| G{g} | {gi['new_best_avg']} | {gi['new_mean_avg']} | {gi['best_avg']} ({gi['best_kind']}) | {seed_avg or '-'} |")
+        lines += ["", "```"]
+        for g in sorted(sq["gens"], key=int):
+            gi = sq["gens"][g]
+            lines.append(f"G{g} {gi['best_avg']:.2f} |{bar(gi['best_avg'])}|  (seed={gi['seed_avg'] or '-'})")
+        lines += ["```", ""]
+    # 2. 最佳弹药 TOP5
+    all_c = []
+    for qid, sq in st.items():
+        for c in sq.get("all", []):
+            if c.get("avg") is not None and c.get("kind") in ("variant", "seed"):
+                all_c.append(c)
+    all_c.sort(key=lambda c: -c["avg"])
+    lines += ["## 最佳弹药 TOP5（全池，含新项目 STAR）", ""]
+    for i, c in enumerate(all_c[:5], 1):
+        jud = "；".join(f"{p}={s['score']}" for p, s in c.get("scores", {}).items())
+        lines += [f"### TOP{i} [{c['qid']}] {c['kind']}/{c['op']} G{c['gen']} 均分 {c['avg']}（{jud}）", "",
+                  "> " + c["text"].replace("\n", "\n> "), ""]
+    # 3. 评委分歧点
+    lines += ["## 评委分歧点（同一答案 3 评委分差 ≥3 分，取前 15 条）", ""]
+    diverg = []
+    for c in all_c:
+        ss = [s["score"] for s in c.get("scores", {}).values()]
+        if len(ss) >= 3 and max(ss) - min(ss) >= 3.0:
+            names = "、".join(f"{p}{s['score']}" for p, s in c.get("scores", {}).items())
+            diverg.append((max(ss) - min(ss), f"- [{c['qid']}] {c['kind']}/{c['op']} G{c['gen']}（均分 {c['avg']}）分差 {max(ss)-min(ss):.1f}：{names}"))
+    diverg.sort(key=lambda x: -x[0])
+    for _, d in diverg[:15]:
+        lines.append(d)
+    lines.append("")
+    # 4. 新题 winner vs seed（LLM 对比，各 1 次调用）
+    if budget_left() >= 4:
+        for qid in ["P01", "P02"]:
+            sq = st.get(qid, {})
+            if not sq.get("gens"):
+                continue
+            last_g = sorted(sq["gens"], key=int)[-1]
+            best = next((c for c in sq["all"] if c["id"] == sq["gens"][last_g]["best_id"]), None)
+            seed_avg = sq["gens"]["1"].get("seed_avg")
+            if not best:
+                continue
+            p = f"""对比两段面试答案（同一候选人对同一题）。第二段是进化后的 winner。请列出 winner 相比第一段具体好在哪（3-5 条，须引用两段原文中的具体表述对照），以及 winner 是否丢掉了第一段中值得保留的东西（如有请指出）。只基于两段文本本身。
+
+【第一段（原答案，均分 {seed_avg}）】
+{QUESTIONS[qid]['seed']}
+
+【第二段（winner，均分 {best['avg']}）】
+{best['text']}"""
+            try:
+                txt = call_glm([{"role": "user", "content": p}], 0.3, f"analyze2:{qid}")
+                lines += [f"### {qid} Winner vs seed 改进点分析（LLM 对比）", "", txt.strip(), ""]
+            except Exception as e:
+                lines += [f"### {qid} 改进点分析失败: {e}", ""]
+    with open(REPORT_PATH, "a", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+    print("\n".join(lines))
+    print(f"\n[round2 report] appended -> {REPORT_PATH}", flush=True)
+
 # ---------------- CLI ----------------
 def run_q(qid):
     for g in (1, 2, 3):
@@ -396,6 +505,13 @@ if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "question":
         run_q(sys.argv[2])
+    elif cmd == "round2":
+        plan = [("A01", (4, 5, 6)), ("R01", (4, 5, 6)), ("P01", (1, 2, 3)), ("P02", (1, 2, 3))]
+        for qid, gens in plan:
+            for g in gens:
+                stage(qid, g)
+    elif cmd == "round2report":
+        report_round2()
     elif cmd == "stage":
         stage(sys.argv[2], int(sys.argv[3]))
     elif cmd == "report":
